@@ -17,7 +17,7 @@ modelo de dados em [`docs/entity-relationship-model.md`](docs/entity-relationshi
 
 ## Tecnologias
 
-- Ruby 3.4.10 (ver [`.ruby-version`](.ruby-version)) e Rails 8.1
+- Ruby 3.4.13 (ver [`.ruby-version`](.ruby-version)) e Rails 8.1
 - SQLite como banco de dados
 - HAML para as views, Propshaft para os assets e Hotwire (Turbo e Stimulus)
 - RSpec, Minitest, Cucumber e Capybara para os testes
@@ -27,7 +27,7 @@ modelo de dados em [`docs/entity-relationship-model.md`](docs/entity-relationshi
 
 ### Pré-requisitos
 
-- Ruby 3.4.10. Recomendamos um gerenciador de versões como
+- Ruby 3.4.13. Recomendamos um gerenciador de versões como
   [mise](https://mise.jdx.dev/) ou [rbenv](https://github.com/rbenv/rbenv),
   que leem o `.ruby-version` automaticamente.
 - SQLite 3 e as bibliotecas de compilação do sistema (`build-essential` e
