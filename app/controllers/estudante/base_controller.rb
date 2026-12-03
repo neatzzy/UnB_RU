@@ -1,11 +1,18 @@
+# Telas do Portal do Estudante.
 module Estudante
-  # Controllers do Portal do Estudante: exigem login e usam o layout "estudante".
+  # Base dos controllers do Portal do Estudante: exigem login e usam o layout "estudante".
   class BaseController < ApplicationController
     layout "estudante"
 
     private
 
-    # Funcionário também usa o portal (home e extrato), mas o FastPass é só para alunos.
+    # Filtro +before_action+ das telas do FastPass, que são só para alunos. O funcionário também
+    # usa o portal (home e extrato).
+    #
+    # Argumentos:: nenhum.
+    # Retorno:: nenhum.
+    # Efeitos colaterais:: redireciona os outros perfis para +home_path+ com o alerta "O FastPass é
+    #                      exclusivo para alunos".
     def exigir_aluno
       return if current_user.aluno?
 
