@@ -66,6 +66,9 @@ group :development, :test do
 
   # Qualidade do código (Sprint 3): Flog/Reek/Flay para o ABC score por método.
   gem "rubycritic", require: false
+
+  # Documentação do código (Sprint 3): bin/rails rdoc e bin/rails rdoc:coverage.
+  gem "rdoc", require: false
 end
 
 group :development do
