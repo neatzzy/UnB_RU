@@ -1,0 +1,11 @@
+UnB RU — Entrega da Terceira Sprint
+
+Repositório: https://github.com/Miguel-MCM/UnB_RU
+Wiki da Sprint 3: https://github.com/Miguel-MCM/UnB_RU/wiki/Sprint-3
+Vídeo de apresentação: https://youtu.be/MduutlpXYtY?is=edtL1oR0_PTacf9k
+
+Integrantes:
+- Miguel Carvalho de Medeiros - 211069341
+- João Filipe Araújo Monteiro de lima - 231013574
+- João Pedro Borges Saraiva - 231025280
+- Matheus de Souza Fernandes - 231025243
