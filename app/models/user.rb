@@ -2,6 +2,7 @@
 class User < ApplicationRecord
   # Matrícula SIGAA (ex: 2023123456) ou SIAPE (ex: 1984201): apenas dígitos.
   FORMATO_MATRICULA = /\A\d{7,12}\z/
+  # Tamanho mínimo da senha no cadastro.
   TAMANHO_MINIMO_SENHA = 8
 
   has_secure_password

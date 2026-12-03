@@ -1,10 +1,19 @@
+# Helpers do extrato (#3).
 module ExtratosHelper
-  # "-R$ 4,50" para débitos e "+R$ 45,00" para recargas.
+  # Valor em reais com sinal.
+  #
+  # Argumentos:: +valor+ (BigDecimal).
+  # Retorno:: String como "+R$ 45,00" para recarga e "-R$ 4,50" para débito.
+  # Efeitos colaterais:: nenhum.
   def moeda_assinada(valor)
     valor.positive? ? "+#{number_to_currency(valor)}" : number_to_currency(valor)
   end
 
-  # "Hoje", "Ontem" ou o dia da semana.
+  # Dia de um lançamento, do jeito que o extrato mostra.
+  #
+  # Argumentos:: +momento+ (Time ou Date).
+  # Retorno:: "Hoje", "Ontem" ou o dia da semana.
+  # Efeitos colaterais:: nenhum.
   def dia_relativo(momento)
     data = momento.to_date
 
@@ -15,6 +24,11 @@ module ExtratosHelper
     end
   end
 
+  # Classe CSS da etiqueta de cada tipo de lançamento.
+  #
+  # Argumentos:: +tipo+, como "Almoço" ou "Recarga de Saldo".
+  # Retorno:: String como "etiqueta--almoco", ou "etiqueta--neutra" para tipo desconhecido.
+  # Efeitos colaterais:: nenhum.
   def etiqueta_do_tipo(tipo)
     case tipo.to_s.downcase
     when /almoço/ then "etiqueta--almoco"
