@@ -1,5 +1,4 @@
 class RestaurantesController < ApplicationController
-  # Só o administrador cadastra/edita/remove restaurantes (a ordem importa: primeiro o login)
   before_action :exigir_login
   before_action :exigir_administrador
   before_action :carregar_restaurante, only: %i[edit update destroy]
@@ -48,7 +47,6 @@ class RestaurantesController < ApplicationController
     @restaurante = Restaurante.find(params[:id])
   end
 
-  # Segurança (strong parameters): só aceita os campos listados
   def restaurante_params
     params.require(:restaurante).permit(
       :campus_id, :nome, :piso, :capacidade_lugares, :status,

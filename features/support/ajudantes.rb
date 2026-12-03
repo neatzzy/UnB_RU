@@ -17,7 +17,6 @@ module Ajudantes
     restaurante
   end
 
-  # Cenário completo do FastPass (issue 16). Define @sessao, @estudante, @inscricao, @dia.
   def montar_cenario_fastpass(saldo: 10)
     @dia = Time.zone.local(2026, 11, 11)
     campus = Campus.find_or_create_by!(nome: "Darcy Ribeiro")
@@ -47,5 +46,4 @@ module Ajudantes
   end
 end
 
-# "World" só existe dentro do Cucumber; o RSpec carrega este arquivo com require e usa "include Ajudantes"
 World(Ajudantes) if respond_to?(:World)

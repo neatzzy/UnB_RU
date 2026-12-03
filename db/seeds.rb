@@ -1,27 +1,13 @@
-# Dados para usar o sistema em DESENVOLVIMENTO.
-# Rodar com: ruby bin/rails db:seed
-# Pode rodar várias vezes: find_or_create_by! só cria o que ainda não existe
-# (os cardápios são refeitos a cada execução a partir do cardapio_2.json).
-#
-# Logins de teste dos funcionários (senha de todos: senha123):
-#   Administrador  SIAPE 1000001  -> pode gerenciar restaurantes e catracas
-#   Operador       SIAPE 1000002  -> opera a catraca
-#   Gestor         SIAPE 1000003  -> turnos, relatório de operação e relatório global
-
 require 'json'
 
-# --- Estrutura base ---------------------------------------------------------
 
 campus = Campus.find_or_create_by!(nome: "Darcy Ribeiro")
 
-# Tarifa: quanto cada grupo paga por refeição (a validação do FastPass depende disso)
 grupo = GrupoTarifario.find_or_create_by!(nome: "Grupo I") { |g| g.descricao = "Grupo padrão" }
 { cafe_da_manha: 2.00, almoco: 5.00, jantar: 5.00 }.each do |refeicao, valor|
   Tarifa.find_or_create_by!(grupo_tarifario: grupo, tipo_refeicao: refeicao) { |t| t.valor = valor }
 end
 
-# Funcionários (a senha é guardada com hash pelo método Funcionario#senha=).
-# Só fora de produção: em produção NÃO se criam logins com senha conhecida.
 if Rails.env.production?
   puts "Produção: funcionários de teste não foram criados (cadastre-os manualmente)."
 else
@@ -38,21 +24,18 @@ else
   end
 end
 
-# Um restaurante com uma catraca para a tela de seleção de ponto de acesso
 restaurante = Restaurante.find_or_create_by!(campus: campus, nome: "RU Darcy") do |r|
   r.piso = 1
   r.capacidade_lugares = 300
 end
 restaurante.catracas.find_or_create_by!(numero: 1) { |c| c.descricao = "Entrada principal" }
 
-# --- Turnos e cardápios -----------------------------------------------------
 
 puts "Limpando cardápios antigos..."
 ItemCardapio.delete_all
 Cardapio.delete_all
 
 puts "Criando Turnos..."
-# find_or_create_by!: os turnos podem ter sorteios/acessos ligados, então não são apagados
 turnos = {
   'cafe_da_manha' => [ 'CAFE_DA_MANHA', '07:00:00', '09:00:00' ],
   'almoco'        => [ 'ALMOCO',        '11:00:00', '14:30:00' ],

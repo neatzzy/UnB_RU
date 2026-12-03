@@ -1,7 +1,5 @@
 # frozen_string_literal: true
 
-# features/step_definitions/recarga_saldo_steps.rb
-
 Dado(/^que o estudante possui "([^"]*)" reais de saldo na conta$/) do |valor|
   grupo = GrupoTarifario.find_or_create_by!(nome: 'Grupo III', descricao: 'Pagante')
   @estudante = Estudante.find_or_create_by!(matricula: '242001508') do |e|
@@ -11,10 +9,6 @@ Dado(/^que o estudante possui "([^"]*)" reais de saldo na conta$/) do |valor|
   end
   @estudante.update!(saldo: valor.to_f)
 
-  # visit login_path
-  # fill_in 'Matrícula', with: @estudante.matricula
-  # fill_in 'Senha', with: 'senha_segura_123'
-  # click_button 'Entrar'
   visit test_login_path(@estudante.id)
   visit new_recarga_path
 end

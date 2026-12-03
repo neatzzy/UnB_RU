@@ -1,7 +1,6 @@
 # frozen_string_literal: true
 
 Dado(/^que o administrador está logado(?: no sistema)?$/) do
-  # O relatório global exige funcionário logado com perfil de administrador
   administrador = Funcionario.find_or_create_by!(siape: '1000099') do |f|
     f.nome = 'Administrador Teste'
     f.senha_hash = 'hash'

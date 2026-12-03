@@ -1,7 +1,6 @@
 require "rails_helper"
 require Rails.root.join("features/support/ajudantes")
 
-# Issue #16: Validação Rigorosa FastPass (tela onde o operador lê o passe)
 RSpec.describe FastpassController, type: :controller do
   include Ajudantes
   include ActiveSupport::Testing::TimeHelpers
@@ -23,7 +22,7 @@ RSpec.describe FastpassController, type: :controller do
 
   context "com funcionário logado e ponto de acesso escolhido" do
     before do
-      montar_cenario_fastpass(saldo: 10) # define @sessao, @estudante, @inscricao, @dia
+      montar_cenario_fastpass(saldo: 10)
       session[:funcionario_id] = @sessao.funcionario_id
       session[:sessao_operacao_id] = @sessao.id
     end

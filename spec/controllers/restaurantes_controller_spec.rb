@@ -1,7 +1,5 @@
 require "rails_helper"
 require Rails.root.join("features/support/ajudantes")
-
-# Issue #8: Gestão de Restaurantes e Catracas (só administrador)
 RSpec.describe RestaurantesController, type: :controller do
   include Ajudantes
 

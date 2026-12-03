@@ -1,7 +1,6 @@
 require "rails_helper"
 require Rails.root.join("features/support/ajudantes")
 
-# Issue #4: Autenticação do Funcionário
 RSpec.describe SessoesController, type: :controller do
   include Ajudantes
 

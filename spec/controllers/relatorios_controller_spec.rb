@@ -99,7 +99,6 @@ RSpec.describe RelatoriosController, type: :request do
 
   describe "GET /relatorio_global_acessos" do
     before do
-      # O relatório global exige funcionário logado com perfil de administrador ou gestor
       administrador = Funcionario.create!(siape: "1000099", nome: "Administrador Teste", senha: "senha123", perfil: :administrador)
       post login_path, params: { siape: administrador.siape, senha: "senha123" }
     end

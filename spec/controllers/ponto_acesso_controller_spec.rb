@@ -1,7 +1,6 @@
 require "rails_helper"
 require Rails.root.join("features/support/ajudantes")
 
-# Issue #5: Configuração de Ponto de Acesso (restaurante + catraca, logo após o login)
 RSpec.describe PontoAcessoController, type: :controller do
   include Ajudantes
 

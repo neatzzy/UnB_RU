@@ -1,7 +1,5 @@
 # frozen_string_literal: true
 
-# features/step_definitions/cadastro_usuario_steps.rb
-
 Dado(/^que o estudante está na tela de "Cadastro"$/) do
   GrupoTarifario.find_or_create_by!(nome: 'Grupo Padrão', descricao: 'Grupo para testes')
 

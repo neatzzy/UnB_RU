@@ -1,7 +1,3 @@
-# Steps da feature features/gestaoDeRestaurantes.feature
-# Os textos vêm da .feature; "funcionarios" aparece sem acento lá mesmo.
-
-# --- Cadastrar ---
 Dado(/^que o administrador acessa a tela de cadastro de restaurantes$/) do
   Campus.create!(nome: "Darcy Ribeiro")
   entrar_como(criar_funcionario(perfil: :administrador))
@@ -33,7 +29,6 @@ E(/^os funcionarios podem selecionar o restaurante e a catraca física na Aplica
   expect(Restaurante.status_em_operacao.where(nome: "RU Darcy")).to exist
 end
 
-# --- Editar ---
 Dado(/^que o administrador acessa a tela de edição de restaurantes$/) do
   @restaurante = criar_restaurante_com_catraca(nome: "RU Antigo")
   entrar_como(criar_funcionario(perfil: :administrador))
@@ -64,7 +59,6 @@ E(/^os funcionarios podem selecionar o restaurante e a catraca física atualizad
   expect(Restaurante.status_em_operacao.where(nome: "RU Novo")).to exist
 end
 
-# --- Remover ---
 Dado(/^que o administrador acessa a tela de remoção de restaurantes$/) do
   @restaurante = criar_restaurante_com_catraca(nome: "RU Antigo")
   entrar_como(criar_funcionario(perfil: :administrador))

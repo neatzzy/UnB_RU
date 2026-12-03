@@ -14,7 +14,6 @@ class PontoAcessoController < ApplicationController
     return recusar("A catraca #{catraca.numero} não está disponível") if catraca.status_manutencao? || catraca.status_desativada?
 
     sessao = nil
-    # Transação: ou encerra a sessão antiga E abre a nova, ou não faz nada
     SessaoOperacao.transaction do
       # o banco só aceita uma sessão aberta por funcionário
       SessaoOperacao.where(funcionario_id: funcionario_logado.id, encerrada_em: nil)
@@ -38,7 +37,6 @@ class PontoAcessoController < ApplicationController
     @restaurantes = Restaurante.includes(:catracas).order(:nome)
   end
 
-  # Volta para a mesma tela mostrando o erro (e não cria nenhuma sessão de operação)
   def recusar(mensagem)
     carregar_restaurantes
     flash.now[:alert] = mensagem

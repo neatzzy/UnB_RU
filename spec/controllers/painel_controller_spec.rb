@@ -1,7 +1,6 @@
 require "rails_helper"
 require Rails.root.join("features/support/ajudantes")
 
-# Issues #4 e #5: a tela principal só abre para funcionário logado e com ponto de acesso escolhido
 RSpec.describe PainelController, type: :controller do
   include Ajudantes
 

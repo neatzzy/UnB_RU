@@ -2,7 +2,7 @@ class Restaurante < ApplicationRecord
   self.table_name = "restaurantes"
   belongs_to :campus
   # Ao remover o restaurante, removemos as catracas dele. Se alguma catraca já tem sessão
-  # de operação (histórico), o Rails recusa e o controller mostra uma mensagem.
+  # de operação, o Rails recusa e o controller mostra uma mensagem.
   has_many :catracas, dependent: :destroy
   # Permite criar/editar as catracas no mesmo formulário do restaurante
   accepts_nested_attributes_for :catracas,

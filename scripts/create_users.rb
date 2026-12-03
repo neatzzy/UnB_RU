@@ -1,5 +1,3 @@
-# Uso: ruby scripts/create_users.rb [qtd_students] [qtd_employees]
-# Padrão: 50 students, 10 employees, users.json na raiz do repositório
 
 require 'json'
 require 'securerandom'
@@ -36,14 +34,12 @@ def random_digits(count)
   Array.new(count) { rand(10) }.join
 end
 
-# 2 dígitos de ano + 2 dígitos de semestre (10 ou 20) + 5 dígitos aleatórios
 def student_registration
   year     = format('%02d', rand(17..26))
   semester = [ 10, 20 ].sample
   "#{year}#{semester}#{random_digits(5)}"
 end
 
-# 7 dígitos aleatórios
 def employee_registration
   random_digits(7)
 end

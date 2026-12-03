@@ -4,8 +4,6 @@ require "prawn"
 require "prawn/table"
 
 class RelatoriosController < ApplicationController
-  # O relatório global mostra nomes e horários de entrada dos estudantes: só para quem está
-  # logado e tem perfil de gestor ou administrador.
   before_action :exigir_login, only: :acessos
   before_action :exigir_gestor_ou_administrador, only: :acessos
   before_action :require_gestor, only: %i[index exportar]

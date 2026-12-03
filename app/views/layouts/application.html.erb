@@ -11,19 +11,14 @@
 
     <%= yield :head %>
 
-    <%# Enable PWA manifest for installable apps (make sure to enable in config/routes.rb too!) %>
-    <%#= tag.link rel: "manifest", href: pwa_manifest_path(format: :json) %>
-
     <link rel="icon" href="/icon.png" type="image/png">
     <link rel="icon" href="/icon.svg" type="image/svg+xml">
     <link rel="apple-touch-icon" href="/icon.png">
 
-    <%# Fonte das telas do Figma (se estiver sem internet, o navegador usa uma fonte do sistema) %>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;500;600;700;800&display=swap">
 
-    <%# Includes all stylesheet files in app/assets/stylesheets %>
     <%= stylesheet_link_tag :app, "data-turbo-track": "reload" %>
     <%= javascript_importmap_tags %>
   </head>
@@ -36,7 +31,6 @@
 
     <header class="topo">
       <div class="topo__faixa">
-        <%# A marca leva cada tipo de usuário para a sua "casa" %>
         <% casa = funcionario_logado ? root_path : (current_estudante ? extrato_estudante_path(current_estudante) : login_path) %>
         <%= link_to casa, class: "marca", "aria-label": "UnB RU, início" do %>
           <span class="marca__nome">RU UnB</span>
@@ -91,7 +85,6 @@
             <%= link_aba "Ponto de acesso", ponto_acesso_path, :catraca %>
             <%= link_aba "FastPass", fastpass_path, :raio %>
             <%= link_aba "Catraca", catraca_validacao_path, :cracha %>
-            <%# Cada item só aparece para quem tem permissão de abri-lo (as telas também conferem no servidor) %>
             <% if funcionario_logado.perfil_administrador? || funcionario_logado.perfil_gestor? %>
               <%= link_aba "Relatório global", relatorio_global_acessos_path, :arquivo %>
             <% end %>
@@ -118,8 +111,6 @@
     </header>
 
     <main id="conteudo">
-      <%# Rede de segurança: se a página não mostrou os avisos (flash), mostramos aqui,
-          para que nenhuma mensagem do sistema se perca. %>
       <% if !content_for?(:flash_renderizado) && (flash[:notice] || flash[:alert]) %>
         <div class="pagina pagina--aviso"><%= render "shared/flash" %></div>
       <% end %>
