@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <title><%= content_for(:title) || "UnB RU" %></title>
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="application-name" content="UnB RU">
+    <meta name="mobile-web-app-capable" content="yes">
+    <%= csrf_meta_tags %>
+    <%= csp_meta_tag %>
+
+    <%= yield :head %>
+
+    <link rel="icon" href="/icon.png" type="image/png">
+    <link rel="icon" href="/icon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="/icon.png">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;500;600;700;800&display=swap">
+
+    <%= stylesheet_link_tag :app, "data-turbo-track": "reload" %>
+    <%= javascript_importmap_tags %>
+  </head>
+
+  <%= render "shared/popup_fastpass" %>
+  </body>
+
+  <body>
+    <a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+    <header class="topo">
+      <div class="topo__faixa">
+        <% casa = funcionario_logado ? root_path : (current_estudante ? extrato_estudante_path(current_estudante) : login_path) %>
+        <%= link_to casa, class: "marca", "aria-label": "UnB RU, início" do %>
+          <span class="marca__nome">RU UnB</span>
+          <span class="marca__sub">Darcy Ribeiro</span>
+        <% end %>
+
+        <% if funcionario_logado %>
+          <div class="topo__titulo">
+            <strong>Aplicação de Controle</strong>
+            <span>
+              <% if sessao_operacao_atual %>
+                <%= sessao_operacao_atual.catraca.restaurante.nome %> • Catraca <%= sessao_operacao_atual.catraca.numero %>
+              <% else %>
+                Ponto de acesso não selecionado
+              <% end %>
+            </span>
+          </div>
+
+          <div class="topo__usuario">
+            <div>
+              <b><%= funcionario_logado.nome %></b>
+              <small><%= funcionario_logado.perfil.to_s.humanize %> • SIAPE <%= funcionario_logado.siape.to_s.strip %></small>
+            </div>
+            <span class="avatar"><%= icone :usuario %></span>
+            <%= button_to logout_path, method: :delete, class: "botao botao--secundario botao--pequeno" do %>
+              <%= icone :sair, tamanho: 16 %> Sair
+            <% end %>
+          </div>
+        <% elsif current_estudante %>
+          <div class="topo__titulo">
+            <strong>Portal do Estudante</strong>
+            <span>Carteira e acessos ao RU</span>
+          </div>
+
+          <div class="topo__usuario">
+            <div>
+              <b><%= current_estudante.nome %></b>
+              <small>Matrícula <%= current_estudante.matricula.to_s.strip %></small>
+            </div>
+            <span class="avatar"><%= icone :usuario %></span>
+            <%= button_to logout_estudante_path, method: :delete, class: "botao botao--secundario botao--pequeno" do %>
+              <%= icone :sair, tamanho: 16 %> Sair
+            <% end %>
+          </div>
+        <% end %>
+      </div>
+
+      <nav class="abas" aria-label="Menu principal">
+        <div class="abas__lista">
+          <% if funcionario_logado %>
+            <%= link_aba "Início", root_path, :prancheta %>
+            <%= link_aba "Ponto de acesso", ponto_acesso_path, :catraca %>
+            <%= link_aba "FastPass", fastpass_path, :raio %>
+            <%= link_aba "Catraca", catraca_validacao_path, :cracha %>
+            <% if funcionario_logado.perfil_administrador? || funcionario_logado.perfil_gestor? %>
+              <%= link_aba "Relatório global", relatorio_global_acessos_path, :arquivo %>
+            <% end %>
+            <% if funcionario_logado.perfil_administrador? %>
+              <%= link_aba "Restaurantes", restaurantes_path, :predio %>
+            <% end %>
+            <% if funcionario_logado.perfil_gestor? %>
+              <%= link_aba "Turnos", new_turno_path, :relogio %>
+              <%= link_aba "Relatórios", relatorios_path, :arquivo %>
+            <% end %>
+          <% elsif current_estudante %>
+            <%= link_aba "Meu extrato", extrato_estudante_path(current_estudante), :carteira %>
+            <%= link_aba "Recarga", new_recarga_path, :mais %>
+            <%= link_aba "FastPass", inscricoes_fastpass_path, :bilhete %>
+            <%= link_aba "Cardápio", cardapio_atual_path, :talheres %>
+          <% else %>
+            <%= link_aba "Cardápio", cardapio_atual_path, :talheres %>
+            <%= link_aba "Login do estudante", login_estudante_path, :entrar %>
+            <%= link_aba "Cadastro de estudante", new_estudante_path, :usuario %>
+            <%= link_aba "Acesso do funcionário", login_path, :cadeado %>
+          <% end %>
+        </div>
+      </nav>
+    </header>
+
+    <main id="conteudo">
+      <% if !content_for?(:flash_renderizado) && (flash[:notice] || flash[:alert]) %>
+        <div class="pagina pagina--aviso"><%= render "shared/flash" %></div>
+      <% end %>
+
+      <%= yield %>
+    </main>
+  </body>
+</html>
