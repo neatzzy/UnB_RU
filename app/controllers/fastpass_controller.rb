@@ -2,6 +2,7 @@
 
 class FastpassController < ApplicationController
   before_action :exigir_login
+  before_action :exigir_ponto_de_acesso
 
   def new
     momento_simulado if Rails.env.development?

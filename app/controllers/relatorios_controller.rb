@@ -47,7 +47,7 @@ class RelatoriosController < ApplicationController
     end
 
     if @acessos.blank?
-      redirect_to relatorios_path, alert: "Não há movimentações no período selecionado."
+      redirect_to relatorios_path, alert: "Não há movimentações no período selecionado"
       return
     end
 
@@ -68,7 +68,7 @@ class RelatoriosController < ApplicationController
       )
       pdf.font "CustomSans"
     end
-    
+
     pdf.text "Relatório de Movimentações", size: 18, style: :bold
     pdf.move_down 6
     pdf.text "Período: #{@data_inicio} a #{@data_fim}", size: 11

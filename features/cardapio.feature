@@ -16,5 +16,3 @@ Funcionalidade: Cardápio da refeição atual
         Dado que o RU não está no horário de funcionamento
 		Quando o estudante tenta acessar o cardápio
 		Então ele vê "Nenhuma refeição está sendo servida no momento"
-
-    

@@ -124,7 +124,7 @@ RSpec.describe RelatoriosController, type: :controller do
 
           expect(response).to redirect_to(relatorios_path)
           expect(response.content_type).not_to include("application/pdf")
-          expect(flash[:alert]).to eq("Nenhum registro encontrado para o período")
+          expect(flash[:alert]).to eq("Não há movimentações no período selecionado")
         end
       end
     end

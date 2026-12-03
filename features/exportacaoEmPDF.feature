@@ -17,7 +17,7 @@ Funcionalidade: Exportação em PDF do Relatório de Operação
         E seleciona um período sem registros
         Quando ele clica em "Exportar PDF"
         Então o sistema não deve gerar o PDF
-        E deve exibir a mensagem "Nenhum registro encontrado para o período"
+        E deve exibir a mensagem "Não há movimentações no período selecionado"
 
     Cenário: Tentativa de exportação por usuário não autorizado
         Dado que o usuário logado não é gestor

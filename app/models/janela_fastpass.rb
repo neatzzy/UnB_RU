@@ -11,8 +11,6 @@ class JanelaFastpass < ApplicationRecord
   validates :cota_vagas, numericality: { only_integer: true, greater_than_or_equal_to: 0 }
   validates :ativa, inclusion: { in: [ true, false ] }
   validate :hora_inicio_menor_que_hora_fim
-  validate :dentro_do_horario_do_turno
-  validate :sem_sobreposicao_de_horario
 
   def horario_formatado
     "#{hora_inicio.strftime('%H:%M')} - #{hora_fim.strftime('%H:%M')}"
