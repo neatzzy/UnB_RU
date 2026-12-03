@@ -1,3 +1,4 @@
+# Base de todos os controllers: inclui a autenticação (Authentication) e aceita só navegadores modernos.
 class ApplicationController < ActionController::Base
   include Authentication
 
