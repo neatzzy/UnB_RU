@@ -1,0 +1,7 @@
+<% if flash[:notice] %>
+  <div class="alert theme-success mb-4"><%= flash[:notice] %></div>
+<% end %>
+
+<% Array(flash[:alert]).each do |mensagem| %>
+  <div class="alert theme-danger mb-4"><%= mensagem %></div>
+<% end %>

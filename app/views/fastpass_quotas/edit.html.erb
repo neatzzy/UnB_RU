@@ -1,0 +1,67 @@
+<% content_for :title, "Vagas e Cotas FastPass" %>
+<main class="container py-4">
+  <div class="d-flex flex-wrap justify-content-between align-items-center gap-3 mb-4">
+    <h1 class="h2 fg-primary mb-0">Vagas e Cotas FastPass</h1>
+    <%= button_to "Redefinir Padrões", restore_fastpass_quotas_path, class: "btn-solid theme-secondary" %>
+  </div>
+
+  <% if flash[:notice] %>
+    <p class="alert theme-success mb-4"><%= flash[:notice] %></p>
+  <% end %>
+  <% if flash[:alert] %>
+    <p class="alert theme-danger mb-4"><%= flash[:alert] %></p>
+  <% end %>
+
+  <div class="row g-3 mb-4">
+    <div class="md:col-6">
+      <div class="card shadow-sm h-100">
+        <div class="card-body p-6">
+          <p class="fs-sm fg-3 mb-1">Capacidade segura das catracas FastPass</p>
+          <p class="h3 fw-bold mb-0"><%= @capacity %> estudantes / 15 min</p>
+        </div>
+      </div>
+    </div>
+    <div class="md:col-6">
+      <div class="card shadow-sm h-100">
+        <div class="card-body p-6">
+          <p class="fs-sm fg-3 mb-1">Cota padrão por janela</p>
+          <p class="h3 fw-bold mb-0"><%= @default_quota %> passes</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <% if @timeframes.empty? %>
+    <p>Nenhuma janela de horário cadastrada.</p>
+  <% else %>
+    <%= form_with url: fastpass_quotas_path, method: :patch do %>
+      <div class="card shadow-sm">
+        <div class="card-body p-6">
+          <table class="table mb-4">
+            <thead>
+              <tr>
+                <th>Janela de horário</th>
+                <th>Cota FastPass</th>
+                <th>Nova cota</th>
+              </tr>
+            </thead>
+            <tbody>
+              <% @timeframes.each do |timeframe| %>
+                <% janela = "#{timeframe.starts_at.strftime('%H:%M')} - #{timeframe.ends_at.strftime('%H:%M')}" %>
+                <tr id="timeframe-<%= timeframe.id %>">
+                  <td><%= janela %></td>
+                  <td><%= timeframe.quota_in_database || @default_quota %> passes</td>
+                  <td>
+                    <%= number_field_tag "quotas[#{timeframe.id}]", timeframe.quota_before_type_cast,
+                          class: "form-control", placeholder: @default_quota, aria: { label: "Nova cota #{janela}" } %>
+                  </td>
+                </tr>
+              <% end %>
+            </tbody>
+          </table>
+          <%= submit_tag "Aplicar Cotas ao Próximo Sorteio", class: "btn-solid theme-primary" %>
+        </div>
+      </div>
+    <% end %>
+  <% end %>
+</main>

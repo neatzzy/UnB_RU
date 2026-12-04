@@ -1,0 +1,9 @@
+# Omakase Ruby styling for Rails
+inherit_gem: { rubocop-rails-omakase: rubocop.yml }
+
+# Cyclomatic Metrics
+Metrics/CyclomaticComplexity:
+  Enabled: true
+  Max: 9
+  Exclude:
+    - "features/support/*.rb" # complexidade alta, mas são apenas tabelas O(1)

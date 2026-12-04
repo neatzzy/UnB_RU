@@ -1,0 +1,35 @@
+<% content_for :title, "Sorteio e Gestão do FastPass" %>
+<div data-bs-theme="light" class="bg-1 min-vh-100">
+  <%= render "header_estudante" %>
+  <%= render "nav_estudante" %>
+
+  <main class="container py-4">
+    <h1 class="h2 fg-primary mb-4">Sorteio e Gestão do FastPass</h1>
+
+    <section class="card shadow-sm">
+      <div class="card-body p-6">
+        <h2 class="h5 fw-semibold mb-4">Ciclo diário de refeições</h2>
+
+        <% if @shifts.empty? %>
+          <p class="mb-0">Os turnos ainda não foram cadastrados.</p>
+        <% else %>
+          <div class="row g-3">
+            <% @shifts.each do |shift| %>
+              <% status = @cycle.status_of(shift) %>
+              <div class="md:col-4">
+                <div id="fastpass-<%= shift.meal_type %>" class="card h-100 text-center p-3">
+                  <p class="fs-sm fg-3 mb-1"><%= shift.starts_at.strftime("%H:%M") %> - <%= shift.ends_at.strftime("%H:%M") %></p>
+                  <p class="fw-semibold mb-1"><%= meal_label(shift.meal_type) %></p>
+                  <p class="mb-0"><%= fastpass_status_label(status) %></p>
+                  <% if status == "open" %>
+                    <p class="fs-sm fg-3 mt-2 mb-0">Resultado do sorteio: <%= @cycle.raffle_time(shift).strftime("%H:%M") %></p>
+                  <% end %>
+                </div>
+              </div>
+            <% end %>
+          </div>
+        <% end %>
+      </div>
+    </section>
+  </main>
+</div>

@@ -1,0 +1,38 @@
+{
+    "segunda-feira": {
+        "cafe_da_manha": {
+            "bebidas": [
+                "Leite integral ou Bebida de soja",
+                "Café OU chá"
+            ],
+            "panificacao": [
+                "Pão francês",
+                "Pão careca",
+                "Pão integral"
+            ],
+            "opcao_extra": null,
+            "gordura": "Manteiga ou creme vegetal",
+            "complemento_padrao": "Carne desfiada",
+            "complemento_ovolactovegetariano": "Queijo muçarela",
+            "complemento_vegetariano_estrito": "Homus de grão de bico",
+            "fruta": "Abacaxi"
+        },
+        "almoco": {
+            "salada_1": "Alface lisa com agrião",
+            "salada_2": "Tomate",
+            "molho_para_salada": [
+                "Ácido"
+            ],
+            "prato_principal_padrao": "Frango assado com manjericão",
+            "prato_principal_ovolactovegetariano": "Quiche de legumes e lentilha gratinada",
+            "prato_principal_vegetariano_estrito": "Refogado de lentilha, couve-flor e brócolis",
+            "guarnicao": "Jardineira verde (Chuchu e abobrinha)",
+            "acompanhamentos": [
+                "Arroz branco e integral",
+                "Feijão preto"
+            ],
+            "sobremesa": "Mix de doces (opção: Fruta)",
+            "bebida": "Refresco de morango"
+        }
+    }
+}

@@ -1,0 +1,939 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>class MenuCatalog - RDoc Documentation</title>
+
+
+  <meta
+    name="keywords"
+    content="ruby,class,MenuCatalog"
+  >
+
+    <meta
+      name="description"
+      content="class MenuCatalog: Catálogo do cardápio semanal do RU, lido de `cardapio. json`."
+    >
+
+
+
+
+
+<!-- Open Graph / Facebook -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="class MenuCatalog - RDoc Documentation">
+
+
+
+    <meta property="og:description" content="Catálogo do cardápio semanal do RU, lido de `cardapio. json`.">
+
+
+
+
+
+<!-- Twitter -->
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="class MenuCatalog - RDoc Documentation">
+
+
+
+    <meta name="twitter:description" content="Catálogo do cardápio semanal do RU, lido de `cardapio. json`.">
+
+
+
+<script type="text/javascript">
+  var rdoc_rel_prefix = "./";
+  var index_rel_prefix = "./";
+</script>
+
+<script
+  src="./js/theme-toggle.js?v=8.1.0"
+></script>
+
+<script
+  src="./js/search_navigation.js?v=8.1.0"
+  defer
+></script>
+
+<script
+  src="./js/search_data.js?v=8.1.0"
+  defer
+></script>
+
+<script
+  src="./js/search_ranker.js?v=8.1.0"
+  defer
+></script>
+
+<script
+  src="./js/search_controller.js?v=8.1.0"
+  defer
+></script>
+
+<script
+  src="./js/c_highlighter.js?v=8.1.0"
+  defer
+></script>
+
+<script
+  src="./js/bash_highlighter.js?v=8.1.0"
+  defer
+></script>
+
+<script
+  src="./js/aliki.js?v=8.1.0"
+  defer
+></script>
+
+<link
+  href="./css/rdoc.css?v=8.1.0"
+  rel="stylesheet"
+>
+
+
+
+
+<body role="document" class="class has-toc">
+<svg xmlns="http://www.w3.org/2000/svg" style="display: none;">
+  <!-- Chevron (right arrow) - used for expand/collapse -->
+  <symbol
+    id="icon-chevron"
+    viewBox="0 0 24 24"
+    fill="none"
+    stroke="currentColor"
+    stroke-width="2"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  >
+    <polyline points="9 18 15 12 9 6"></polyline>
+  </symbol>
+
+  <!-- File/Document - Pages section -->
+  <symbol
+    id="icon-file"
+    viewBox="0 0 24 24"
+    fill="none"
+    stroke="currentColor"
+    stroke-width="2"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  >
+    <path
+      d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z"
+    ></path>
+
+    <polyline points="14 2 14 8 20 8"></polyline>
+  </symbol>
+
+  <!-- Layers/Stack - Classes and Modules section -->
+  <symbol
+    id="icon-layers"
+    viewBox="0 0 24 24"
+    fill="none"
+    stroke="currentColor"
+    stroke-width="2"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  >
+    <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
+    <polyline points="2 17 12 22 22 17"></polyline>
+    <polyline points="2 12 12 17 22 12"></polyline>
+  </symbol>
+
+  <!-- Curly braces with C - Class Methods section -->
+  <symbol
+    id="icon-class-methods"
+    viewBox="0 0 24 24"
+    fill="none"
+    stroke="currentColor"
+    stroke-width="2"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  >
+    <path d="M6 3C3.5 3 2 4.5 2 7v3c0 1.5-1 2-1 2s1 .5 1 2v5c0 2.5 1.5 4 4 4"></path>
+    <path d="M18 3c2.5 0 4 1.5 4 4v3c0 1.5 1 2 1 2s-1 .5-1 2v5c0 2.5-1.5 4-4 4"></path>
+
+    <text
+      x="12"
+      y="17"
+      text-anchor="middle"
+      font-size="13"
+      font-weight="bold"
+      fill="currentColor"
+      stroke="none"
+    >
+      C
+    </text>
+  </symbol>
+
+  <!-- Curly braces with I - Instance Methods section -->
+  <symbol
+    id="icon-instance-methods"
+    viewBox="0 0 24 24"
+    fill="none"
+    stroke="currentColor"
+    stroke-width="2"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  >
+    <path d="M6 3C3.5 3 2 4.5 2 7v3c0 1.5-1 2-1 2s1 .5 1 2v5c0 2.5 1.5 4 4 4"></path>
+    <path d="M18 3c2.5 0 4 1.5 4 4v3c0 1.5 1 2 1 2s-1 .5-1 2v5c0 2.5-1.5 4-4 4"></path>
+
+    <text
+      x="12"
+      y="17"
+      text-anchor="middle"
+      font-size="13"
+      font-weight="bold"
+      fill="currentColor"
+      stroke="none"
+    >
+      I
+    </text>
+  </symbol>
+
+  <!-- Double chevrons up - Ancestors section -->
+  <symbol
+    id="icon-ancestors"
+    viewBox="0 0 24 24"
+    fill="none"
+    stroke="currentColor"
+    stroke-width="2"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  >
+    <polyline points="17 11 12 6 7 11"></polyline>
+    <polyline points="17 18 12 13 7 18"></polyline>
+  </symbol>
+
+  <!-- User with plus - Included Modules section -->
+  <symbol
+    id="icon-includes"
+    viewBox="0 0 24 24"
+    fill="none"
+    stroke="currentColor"
+    stroke-width="2"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  >
+    <path d="M16 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+    <circle cx="8.5" cy="7" r="4"></circle>
+
+    <line
+      x1="20"
+      y1="8"
+      x2="20"
+      y2="14"
+    ></line>
+
+    <line
+      x1="23"
+      y1="11"
+      x2="17"
+      y2="11"
+    ></line>
+  </symbol>
+
+  <!-- User with check - Extended Modules section -->
+  <symbol
+    id="icon-extends"
+    viewBox="0 0 24 24"
+    fill="none"
+    stroke="currentColor"
+    stroke-width="2"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  >
+    <path d="M16 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+    <circle cx="8.5" cy="7" r="4"></circle>
+    <polyline points="17 11 19 13 23 9"></polyline>
+  </symbol>
+
+  <!-- List - Sections section -->
+  <symbol
+    id="icon-list"
+    viewBox="0 0 24 24"
+    fill="none"
+    stroke="currentColor"
+    stroke-width="2"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  >
+    <line
+      x1="8"
+      y1="6"
+      x2="21"
+      y2="6"
+    ></line>
+
+    <line
+      x1="8"
+      y1="12"
+      x2="21"
+      y2="12"
+    ></line>
+
+    <line
+      x1="8"
+      y1="18"
+      x2="21"
+      y2="18"
+    ></line>
+
+    <line
+      x1="3"
+      y1="6"
+      x2="3.01"
+      y2="6"
+    ></line>
+
+    <line
+      x1="3"
+      y1="12"
+      x2="3.01"
+      y2="12"
+    ></line>
+
+    <line
+      x1="3"
+      y1="18"
+      x2="3.01"
+      y2="18"
+    ></line>
+  </symbol>
+</svg>
+
+<header class="top-navbar">
+  <a href="./index.html" class="navbar-brand">
+    RDoc Documentation
+  </a>
+
+  <div class="navbar-search" data-search-container>
+    <button id="search-toggle" class="navbar-search-mobile" aria-label="Open search"
+            aria-controls="search-surface" aria-expanded="false" type="button">
+      <span aria-hidden="true">🔍</span>
+    </button>
+
+    <div class="search-backdrop" data-search-close></div>
+    <div id="search-surface" class="search-surface">
+      <form class="search-form" role="search" action="#" method="get" accept-charset="utf-8">
+        <span class="search-icon" aria-hidden="true">🔍</span>
+        <input id="search-field" role="combobox" aria-label="Search"
+               aria-autocomplete="list" aria-controls="search-results"
+               type="text" name="search" placeholder="Search (/) for a class, method..."
+               spellcheck="false" autocomplete="off"
+               title="Type to search, Up and Down to navigate, Enter to load">
+        <button type="button" class="search-close" aria-label="Close search" data-search-close>
+          <span aria-hidden="true">esc</span>
+        </button>
+      </form>
+
+      <div class="search-body">
+        <ul id="search-results" aria-label="Search Results"
+            aria-busy="false" aria-expanded="false"
+            aria-atomic="false" class="initially-hidden search-results"></ul>
+        <div class="search-empty">
+          <p>No recent searches</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Theme toggle button -->
+  <button id="theme-toggle" class="theme-toggle" aria-label="Switch to dark mode" type="button">
+    <span class="theme-toggle-icon" aria-hidden="true">🌙</span>
+  </button>
+</header>
+
+<div id="sidebar-navigation-toggle" role="button" tabindex="0" aria-label="Toggle sidebar" aria-expanded="false" aria-controls="sidebar-navigation">
+  <span aria-hidden="true">&#9776;</span>
+</div>
+
+
+<nav id="sidebar-navigation" role="navigation" hidden>
+  
+
+
+
+
+  <div id="fileindex-section" class="nav-section">
+    <details class="nav-section-collapsible" >
+      <summary class="nav-section-header">
+        <span class="nav-section-icon">
+          <svg>
+            <use href="#icon-file"></use>
+          </svg>
+        </span>
+
+        <span class="nav-section-title">Pages</span>
+
+        <span class="nav-section-chevron">
+          <svg>
+            <use href="#icon-chevron"></use>
+          </svg>
+        </span>
+      </summary>
+
+      <ul class="nav-list">
+
+
+
+
+
+
+
+          <li>
+            <details >
+              <summary>
+                
+                  app
+                  
+                
+              </summary>
+
+              <ul class="link-list">
+
+                  <li>
+                    <a href="./app/assets/stylesheets/application_css.html">
+                      application.css
+                    </a>
+                  </li>
+
+                  <li>
+                    <a href="./app/assets/stylesheets/recharge_css.html">
+                      recharge.css
+                    </a>
+                  </li>
+
+                  <li>
+                    <a href="./app/javascript/application_js.html">
+                      application.js
+                    </a>
+                  </li>
+
+                  <li>
+                    <a href="./app/javascript/controllers/access_point_controller_js.html">
+                      access_point_controller.js
+                    </a>
+                  </li>
+
+                  <li>
+                    <a href="./app/javascript/controllers/application_js.html">
+                      application.js
+                    </a>
+                  </li>
+
+                  <li>
+                    <a href="./app/javascript/controllers/hello_controller_js.html">
+                      hello_controller.js
+                    </a>
+                  </li>
+
+                  <li>
+                    <a href="./app/javascript/controllers/index_js.html">
+                      index.js
+                    </a>
+                  </li>
+
+                  <li>
+                    <a href="./app/views/pwa/service-worker_js.html">
+                      service-worker.js
+                    </a>
+                  </li>
+
+              </ul>
+            </details>
+          </li>
+
+      </ul>
+    </details>
+  </div>
+
+
+  
+
+  
+<div id="parent-class-section" class="nav-section">
+  <details class="nav-section-collapsible" open>
+    <summary class="nav-section-header">
+      <span class="nav-section-icon">
+        <svg><use href="#icon-ancestors"></use></svg>
+      </span>
+      <span class="nav-section-title">Ancestors</span>
+      <span class="nav-section-chevron">
+        <svg><use href="#icon-chevron"></use></svg>
+      </span>
+    </summary>
+    <ul><li>Object</li></ul>
+  </details>
+</div>
+
+
+  
+
+  
+
+  
+  <div class="nav-section">
+    <details class="nav-section-collapsible" open>
+      <summary class="nav-section-header">
+        <span class="nav-section-icon">
+          <svg><use href="#icon-class-methods"></use></svg>
+        </span>
+        <span class="nav-section-title">Class Methods</span>
+        <span class="nav-section-chevron">
+          <svg><use href="#icon-chevron"></use></svg>
+        </span>
+      </summary>
+      <ul class="nav-list" role="directory">
+
+        <li ><a href="#method-c-new">new</a></li>
+
+      </ul>
+    </details>
+  </div>
+
+
+
+  <div class="nav-section">
+    <details class="nav-section-collapsible" open>
+      <summary class="nav-section-header">
+        <span class="nav-section-icon">
+          <svg><use href="#icon-instance-methods"></use></svg>
+        </span>
+        <span class="nav-section-title">Instance Methods</span>
+        <span class="nav-section-chevron">
+          <svg><use href="#icon-chevron"></use></svg>
+        </span>
+      </summary>
+      <ul class="nav-list" role="directory">
+
+        <li ><a href="#method-i-current_meal_at">current_meal_at</a></li>
+
+        <li ><a href="#method-i-menus_for">menus_for</a></li>
+
+        <li ><a href="#method-i-weekdays">weekdays</a></li>
+
+        <li ><a href="#method-i-widget_menu_at">widget_menu_at</a></li>
+
+      </ul>
+    </details>
+  </div>
+
+
+  <div id="classindex-section" class="nav-section">
+  <details class="nav-section-collapsible" open>
+    <summary class="nav-section-header">
+      <span class="nav-section-icon">
+        <svg><use href="#icon-layers"></use></svg>
+      </span>
+      <span class="nav-section-title">Classes and Modules</span>
+      <span class="nav-section-chevron">
+        <svg><use href="#icon-chevron"></use></svg>
+      </span>
+    </summary>
+
+    <ul class="link-list nav-list"><li><code><a href="./Access.html">Access</a></code></li><li><code><a href="./AccessControlController.html">AccessControlController</a></code></li><li><code><a href="./AccessControlHelper.html">AccessControlHelper</a></code></li><li><code><a href="./AccessPointsController.html">AccessPointsController</a></code></li><li><code><a href="./AccessPointsHelper.html">AccessPointsHelper</a></code></li><li><code><a href="./Account.html">Account</a></code></li><li><code><a href="./AdminAuthentication.html">AdminAuthentication</a></code></li><li><code><a href="./AdminSessionsController.html">AdminSessionsController</a></code></li><li><code><a href="./AdminSessionsHelper.html">AdminSessionsHelper</a></code></li><li><code><a href="./AdminShiftsController.html">AdminShiftsController</a></code></li><li><code><a href="./ApplicationController.html">ApplicationController</a></code></li><li><code><a href="./ApplicationHelper.html">ApplicationHelper</a></code></li><li><code><a href="./ApplicationRecord.html">ApplicationRecord</a></code></li><li><code><a href="./Authentication.html">Authentication</a></code></li><li><code><a href="./CreditCard.html">CreditCard</a></code></li><li><code><a href="./FastPassCycle.html">FastPassCycle</a></code></li><li><code><a href="./FastPassEnrollment.html">FastPassEnrollment</a></code></li><li><code><a href="./FastPassRaffle.html">FastPassRaffle</a></code></li><li><code><a href="./FastPassSetting.html">FastPassSetting</a></code></li><li><code><a href="./FastpassController.html">FastpassController</a></code></li><li><code><a href="./FastpassHelper.html">FastpassHelper</a></code></li><li><code><a href="./FastpassQuotasController.html">FastpassQuotasController</a></code></li><li><code><a href="./GlobalHistoriesController.html">GlobalHistoriesController</a></code></li><li><code><a href="./GlobalHistoryPdf.html">GlobalHistoryPdf</a></code></li><li><code><a href="./HomeController.html">HomeController</a></code></li><li><code><a href="./MenuCatalog.html">MenuCatalog</a></code></li><li><code><a href="./MenusController.html">MenusController</a></code></li><li><code><a href="./Notification.html">Notification</a></code></li><li><code><a href="./OperatorSessionsController.html">OperatorSessionsController</a></code></li><li><code><a href="./OperatorSessionsHelper.html">OperatorSessionsHelper</a></code></li><li><code><a href="./Recharge.html">Recharge</a></code></li><li><code><a href="./RechargesController.html">RechargesController</a></code></li><li><code><a href="./Restaurant.html">Restaurant</a></code></li><li><code><a href="./RestaurantsController.html">RestaurantsController</a></code></li><li><code><a href="./RestaurantsHelper.html">RestaurantsHelper</a></code></li><li><code><a href="./Shift.html">Shift</a></code></li><li><code><a href="./StatementPdf.html">StatementPdf</a></code></li><li><code><a href="./StatementsController.html">StatementsController</a></code></li><li><code><a href="./StatementsHelper.html">StatementsHelper</a></code></li><li><code><a href="./Student.html">Student</a></code></li><li><code><a href="./StudentAuthentication.html">StudentAuthentication</a></code></li><li><code><a href="./StudentPortalController.html">StudentPortalController</a></code></li><li><code><a href="./StudentPortalHelper.html">StudentPortalHelper</a></code></li><li><code><a href="./StudentSessionsController.html">StudentSessionsController</a></code></li><li><code><a href="./StudentSessionsHelper.html">StudentSessionsHelper</a></code></li><li><code><a href="./Timeframe.html">Timeframe</a></code></li><li><code><a href="./Transaction.html">Transaction</a></code></li><li><code><a href="./Turnstile.html">Turnstile</a></code></li><li><code><a href="./TurnstilesController.html">TurnstilesController</a></code></li><li><code><a href="./TurnstilesHelper.html">TurnstilesHelper</a></code></li></ul>
+  </details>
+</div>
+
+</nav>
+
+<main role="main" aria-labelledby="class-menucatalog">
+  
+  
+
+  <span id="class-MenuCatalog" class="legacy-anchor"></span>
+  <h1 id="class-menucatalog" class="anchor-link class page-title">
+    <span class="page-title-kind">class</span>
+    <span class="page-title-name">MenuCatalog</span>
+  </h1>
+
+  <section class="description">
+    
+<p>Catálogo do cardápio semanal do RU, lido de <code>cardapio.json</code>.</p>
+
+<p>Não é um model do ActiveRecord: não usa o banco de dados. Responde qual é o cardápio de cada dia e refeição, qual refeição está sendo servida em um horário e qual refeição o widget do Portal do Estudante deve mostrar.</p>
+
+  </section>
+
+
+  <span id="5Buntitled-5D" class="legacy-anchor"></span>
+  <section class="documentation-section anchor-link">
+
+
+
+
+
+    <section class="constants-list">
+      <header>
+        <h3 id="untitled-constants"><a href="#untitled-constants">Constants</a></h3>
+      </header>
+      <dl>
+
+        <dt id="FIELD_LABELS">FIELD_LABELS</dt>
+
+        <dd>
+
+          <p>Nome exibido para cada campo de um cardápio no JSON.</p>
+        </dd>
+
+
+        <dt id="MEALS">MEALS</dt>
+
+        <dd>
+
+          <p>Refeições na ordem do dia, como pares [chave no JSON, nome exibido].</p>
+        </dd>
+
+
+        <dt id="SERVING_WINDOWS">SERVING_WINDOWS</dt>
+
+        <dd>
+
+          <p>Horário de cada refeição, em segundos desde a meia-noite, como [início, fim). O fim não faz parte do horário.</p>
+        </dd>
+
+
+        <dt id="WEEKDAYS">WEEKDAYS</dt>
+
+        <dd>
+
+          <p>Dias da semana na ordem de <code>Time#wday</code> (0 = domingo), como pares [chave no JSON, nome exibido].</p>
+        </dd>
+
+
+      </dl>
+    </section>
+
+
+
+
+
+
+
+
+     <section id="public-class-untitled-method-details" class="method-section anchor-link">
+       <header>
+         <h3 id="public-class-untitled-methods"><a href="#public-class-untitled-methods">Public Class Methods</a></h3>
+       </header>
+
+
+      <div id="method-c-new" class="method-detail anchor-link ">
+        <div class="method-header">
+          <div class="method-heading-group">
+
+              <div class="method-heading">
+                <a href="#method-c-new" title="Link to this method">
+                  <span class="method-name">new</span>
+                  <span class="method-args">(path: Rails.root.join(&quot;cardapio.json&quot;))</span>
+                </a>
+              </div>
+
+
+
+          </div>
+
+
+            <div class="method-controls">
+              <details class="method-source-toggle">
+                <summary><span class="method-source-icon" aria-hidden="true">{}</span> Source</summary>
+              </details>
+            </div>
+
+        </div>
+
+
+          <div class="method-source-code" id="new-source">
+            <pre class="ruby"><span class="ruby-comment"># File app/models/menu_catalog.rb, line 56</span>
+<span class="ruby-keyword">def</span> <span class="ruby-identifier">initialize</span>(<span class="ruby-value">path:</span> <span class="ruby-constant">Rails</span>.<span class="ruby-identifier">root</span>.<span class="ruby-identifier">join</span>(<span class="ruby-string">&quot;</span><span class="ruby-string">cardapio.json</span><span class="ruby-string">&quot;</span>))
+  <span class="ruby-ivar">@menus</span> = <span class="ruby-constant">JSON</span>.<span class="ruby-identifier">parse</span>(<span class="ruby-constant">File</span>.<span class="ruby-identifier">read</span>(<span class="ruby-identifier">path</span>))
+<span class="ruby-keyword">end</span></pre>
+          </div>
+
+
+
+        <div class="method-description">
+
+
+          <p>Carrega o cardápio semanal.</p>
+
+<p>Recebe <code>path:</code>, o caminho do JSON (padrão: <code>cardapio.json</code> na raiz do projeto). Lê o arquivo do disco e guarda o conteúdo em <code>@menus</code>. Não altera o banco de dados. Levanta <code>Errno::ENOENT</code> se o arquivo não existe e <code>JSON::ParserError</code> se o JSON é inválido.</p>
+
+
+        </div>
+
+
+
+
+
+      </div>
+
+
+    </section>
+
+
+
+
+
+
+
+     <section id="public-instance-untitled-method-details" class="method-section anchor-link">
+       <header>
+         <h3 id="public-instance-untitled-methods"><a href="#public-instance-untitled-methods">Public Instance Methods</a></h3>
+       </header>
+
+
+      <div id="method-i-current_meal_at" class="method-detail anchor-link ">
+        <div class="method-header">
+          <div class="method-heading-group">
+
+              <div class="method-heading">
+                <a href="#method-i-current_meal_at" title="Link to this method">
+                  <span class="method-name">current_meal_at</span>
+                  <span class="method-args">(time = Time.current)</span>
+                </a>
+              </div>
+
+
+
+          </div>
+
+
+            <div class="method-controls">
+              <details class="method-source-toggle">
+                <summary><span class="method-source-icon" aria-hidden="true">{}</span> Source</summary>
+              </details>
+            </div>
+
+        </div>
+
+
+          <div class="method-source-code" id="current_meal_at-source">
+            <pre class="ruby"><span class="ruby-comment"># File app/models/menu_catalog.rb, line 93</span>
+<span class="ruby-keyword">def</span> <span class="ruby-identifier">current_meal_at</span>(<span class="ruby-identifier">time</span> = <span class="ruby-constant">Time</span>.<span class="ruby-identifier">current</span>)
+  <span class="ruby-identifier">seconds</span> = <span class="ruby-identifier">time</span>.<span class="ruby-identifier">seconds_since_midnight</span>
+  <span class="ruby-constant">SERVING_WINDOWS</span>.<span class="ruby-identifier">find</span> <span class="ruby-keyword">do</span> <span class="ruby-operator">|</span><span class="ruby-identifier">_meal_key</span>, (<span class="ruby-identifier">starts_at</span>, <span class="ruby-identifier">ends_at</span>)<span class="ruby-operator">|</span>
+    <span class="ruby-identifier">starts_at</span> <span class="ruby-operator">&lt;=</span> <span class="ruby-identifier">seconds</span> <span class="ruby-operator">&amp;&amp;</span> <span class="ruby-identifier">seconds</span> <span class="ruby-operator">&lt;</span> <span class="ruby-identifier">ends_at</span>
+  <span class="ruby-keyword">end</span>&amp;.<span class="ruby-identifier">first</span>
+<span class="ruby-keyword">end</span></pre>
+          </div>
+
+
+
+        <div class="method-description">
+
+
+          <p>Descobre qual refeição está sendo servida em um horário.</p>
+
+<p>Recebe <code>time</code> (padrão: agora). Retorna a chave da refeição (<code>&quot;cafe_da_manha&quot;</code>, <code>&quot;almoco&quot;</code> ou <code>&quot;jantar&quot;</code>), ou <code>nil</code> quando o horário não está em nenhuma das janelas de <a href="MenuCatalog.html#SERVING_WINDOWS"><code>SERVING_WINDOWS</code></a>. Não tem efeitos colaterais.</p>
+
+
+        </div>
+
+
+
+
+
+      </div>
+
+
+      <div id="method-i-menus_for" class="method-detail anchor-link ">
+        <div class="method-header">
+          <div class="method-heading-group">
+
+              <div class="method-heading">
+                <a href="#method-i-menus_for" title="Link to this method">
+                  <span class="method-name">menus_for</span>
+                  <span class="method-args">(weekday_index)</span>
+                </a>
+              </div>
+
+
+
+          </div>
+
+
+            <div class="method-controls">
+              <details class="method-source-toggle">
+                <summary><span class="method-source-icon" aria-hidden="true">{}</span> Source</summary>
+              </details>
+            </div>
+
+        </div>
+
+
+          <div class="method-source-code" id="menus_for-source">
+            <pre class="ruby"><span class="ruby-comment"># File app/models/menu_catalog.rb, line 76</span>
+<span class="ruby-keyword">def</span> <span class="ruby-identifier">menus_for</span>(<span class="ruby-identifier">weekday_index</span>)
+  <span class="ruby-identifier">day_key</span> = <span class="ruby-constant">WEEKDAYS</span>.<span class="ruby-identifier">fetch</span>(<span class="ruby-identifier">weekday_index</span>).<span class="ruby-identifier">first</span>
+  <span class="ruby-identifier">day</span> = <span class="ruby-ivar">@menus</span>.<span class="ruby-identifier">fetch</span>(<span class="ruby-identifier">day_key</span>)
+
+  <span class="ruby-constant">MEALS</span>.<span class="ruby-identifier">filter_map</span> <span class="ruby-keyword">do</span> <span class="ruby-operator">|</span><span class="ruby-identifier">meal_key</span>, <span class="ruby-identifier">label</span><span class="ruby-operator">|</span>
+    <span class="ruby-identifier">content</span> = <span class="ruby-identifier">day</span>[<span class="ruby-identifier">meal_key</span>]
+    { <span class="ruby-value">key</span><span class="ruby-value">:</span> <span class="ruby-identifier">meal_key</span>, <span class="ruby-value">label</span><span class="ruby-value">:</span> <span class="ruby-identifier">label</span>, <span class="ruby-value">content</span><span class="ruby-value">:</span> <span class="ruby-identifier">content</span> } <span class="ruby-keyword">if</span> <span class="ruby-identifier">content</span>
+  <span class="ruby-keyword">end</span>
+<span class="ruby-keyword">end</span></pre>
+          </div>
+
+
+
+        <div class="method-description">
+
+
+          <p>Lista as refeições cadastradas de um dia da semana.</p>
+
+<p>Recebe <code>weekday_index</code>, de 0 (domingo) a 6 (sábado). Retorna um array de hashes <code>{ key:, label:, content: }</code>, na ordem café, almoço e janta. Refeições sem conteúdo no JSON ficam de fora. Não tem efeitos colaterais. Levanta <code>IndexError</code> se o índice está fora de 0..6 e <code>KeyError</code> se o dia não está no JSON.</p>
+
+
+        </div>
+
+
+
+
+
+      </div>
+
+
+      <div id="method-i-weekdays" class="method-detail anchor-link ">
+        <div class="method-header">
+          <div class="method-heading-group">
+
+              <div class="method-heading">
+                <a href="#method-i-weekdays" title="Link to this method">
+                  <span class="method-name">weekdays</span>
+                  <span class="method-args">()</span>
+                </a>
+              </div>
+
+
+
+          </div>
+
+
+            <div class="method-controls">
+              <details class="method-source-toggle">
+                <summary><span class="method-source-icon" aria-hidden="true">{}</span> Source</summary>
+              </details>
+            </div>
+
+        </div>
+
+
+          <div class="method-source-code" id="weekdays-source">
+            <pre class="ruby"><span class="ruby-comment"># File app/models/menu_catalog.rb, line 65</span>
+<span class="ruby-keyword">def</span> <span class="ruby-identifier">weekdays</span>
+  <span class="ruby-constant">WEEKDAYS</span>.<span class="ruby-identifier">map</span>(<span class="ruby-operator">&amp;</span><span class="ruby-value">:</span><span class="ruby-value">last</span>)
+<span class="ruby-keyword">end</span></pre>
+          </div>
+
+
+
+        <div class="method-description">
+
+
+          <p>Lista os nomes dos dias da semana para exibição.</p>
+
+<p>Não recebe argumentos. Retorna um array de strings, de “Domingo” a “Sábado”, na ordem de <code>Time#wday</code>. Não tem efeitos colaterais.</p>
+
+
+        </div>
+
+
+
+
+
+      </div>
+
+
+      <div id="method-i-widget_menu_at" class="method-detail anchor-link ">
+        <div class="method-header">
+          <div class="method-heading-group">
+
+              <div class="method-heading">
+                <a href="#method-i-widget_menu_at" title="Link to this method">
+                  <span class="method-name">widget_menu_at</span>
+                  <span class="method-args">(time = Time.current)</span>
+                </a>
+              </div>
+
+
+
+          </div>
+
+
+            <div class="method-controls">
+              <details class="method-source-toggle">
+                <summary><span class="method-source-icon" aria-hidden="true">{}</span> Source</summary>
+              </details>
+            </div>
+
+        </div>
+
+
+          <div class="method-source-code" id="widget_menu_at-source">
+            <pre class="ruby"><span class="ruby-comment"># File app/models/menu_catalog.rb, line 107</span>
+<span class="ruby-keyword">def</span> <span class="ruby-identifier">widget_menu_at</span>(<span class="ruby-identifier">time</span> = <span class="ruby-constant">Time</span>.<span class="ruby-identifier">current</span>)
+  <span class="ruby-identifier">weekday_index</span>, <span class="ruby-identifier">meal_key</span>, <span class="ruby-identifier">current</span> = <span class="ruby-identifier">widget_meal_at</span>(<span class="ruby-identifier">time</span>)
+
+  <span class="ruby-identifier">menus_for</span>(<span class="ruby-identifier">weekday_index</span>).<span class="ruby-identifier">find</span> { <span class="ruby-operator">|</span><span class="ruby-identifier">menu</span><span class="ruby-operator">|</span> <span class="ruby-identifier">menu</span>[<span class="ruby-value">:</span><span class="ruby-value">key</span>] <span class="ruby-operator">==</span> <span class="ruby-identifier">meal_key</span> }.<span class="ruby-identifier">merge</span>(
+    <span class="ruby-value">weekday_index</span><span class="ruby-value">:</span> <span class="ruby-identifier">weekday_index</span>,
+    <span class="ruby-value">current</span><span class="ruby-value">:</span> <span class="ruby-identifier">current</span>
+  )
+<span class="ruby-keyword">end</span></pre>
+          </div>
+
+
+
+        <div class="method-description">
+
+
+          <p>Monta o cardápio que o widget do Portal do Estudante mostra em um horário.</p>
+
+<p>Recebe <code>time</code> (padrão: agora). A escolha da refeição fica em #widget_meal_at. Retorna o hash de <a href="MenuCatalog.html#method-i-menus_for"><code>menus_for</code></a> para essa refeição, mais <code>weekday_index</code> (o dia do cardápio) e <code>current</code> (<code>true</code> se a refeição está sendo servida agora). Não tem efeitos colaterais.</p>
+
+
+        </div>
+
+
+
+
+
+      </div>
+
+
+    </section>
+
+
+
+
+  </section>
+
+</main>
+
+<aside id="table-of-contents" class="table-of-contents" role="complementary" aria-label="Table of Contents">
+  <div class="toc-sticky">
+    <h3 class="toc-heading">On This Page</h3>
+    <nav class="toc-nav" id="toc-nav" aria-label="Page sections">
+      <!-- Generated by JavaScript based on page headings -->
+    </nav>
+  </div>
+</aside>
+
+
+<footer class="site-footer">
+  
+
+  <div class="footer-bottom">
+    <p>
+      Generated by <a href="https://ruby.github.io/rdoc/">RDoc 8.1.0</a>
+      using the Aliki theme by <a href="http://st0012.dev">Stan Lo</a>
+    </p>
+  </div>
+</footer>
+
+</body>
+
