@@ -1,0 +1,13 @@
+Grupo 6 - Sprint 3
+
+Repositório: https://github.com/bielzinmene/UnB_RU
+Wiki da Sprint 3: https://github.com/bielzinmene/UnB_RU/wiki/Sprint-3
+Pull Request: https://github.com/neatzzy/UnB_RU/pull/78
+Release: https://github.com/bielzinmene/UnB_RU/releases/tag/Sprint_3
+
+Integrantes:
+Gabriel Menezes de Araújo - Matrícula: 241020803
+Fernanda Marques Pereira - Matrícula: 222024560
+Erica Tawany Neres dos Anjos - Matrícula: 241020788
+Danilo Alves Ribeiro - Matrícula: 242003754
+Ian Pereira Silva - Matrícula: 241024286

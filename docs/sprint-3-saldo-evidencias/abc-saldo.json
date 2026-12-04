@@ -1,0 +1,576 @@
+[
+  {
+    "arquivo": "app/controllers/area_estudante_controller.rb",
+    "metodo": "index",
+    "linha": 8,
+    "abc": 0.0,
+    "vetor": "<0, 0, 0>"
+  },
+  {
+    "arquivo": "app/controllers/area_estudante_controller.rb",
+    "metodo": "exigir_estudante",
+    "linha": 16,
+    "abc": 4.47,
+    "vetor": "<0, 4, 2>"
+  },
+  {
+    "arquivo": "app/controllers/recargas_controller.rb",
+    "metodo": "new",
+    "linha": 12,
+    "abc": 1.0,
+    "vetor": "<0, 1, 0>"
+  },
+  {
+    "arquivo": "app/controllers/recargas_controller.rb",
+    "metodo": "create",
+    "linha": 20,
+    "abc": 14.59,
+    "vetor": "<4, 14, 1>"
+  },
+  {
+    "arquivo": "app/controllers/recargas_controller.rb",
+    "metodo": "show",
+    "linha": 40,
+    "abc": 2.0,
+    "vetor": "<0, 2, 0>"
+  },
+  {
+    "arquivo": "app/controllers/recargas_controller.rb",
+    "metodo": "confirmar_pix",
+    "linha": 49,
+    "abc": 6.16,
+    "vetor": "<1, 6, 1>"
+  },
+  {
+    "arquivo": "app/controllers/recargas_controller.rb",
+    "metodo": "parametros_recarga",
+    "linha": 64,
+    "abc": 4.0,
+    "vetor": "<0, 4, 0>"
+  },
+  {
+    "arquivo": "app/controllers/recargas_controller.rb",
+    "metodo": "parametros_cartao",
+    "linha": 74,
+    "abc": 5.0,
+    "vetor": "<0, 5, 0>"
+  },
+  {
+    "arquivo": "app/controllers/recargas_controller.rb",
+    "metodo": "mensagem_da_recarga",
+    "linha": 85,
+    "abc": 2.24,
+    "vetor": "<0, 1, 2>"
+  },
+  {
+    "arquivo": "app/controllers/recargas_controller.rb",
+    "metodo": "exigir_estudante",
+    "linha": 97,
+    "abc": 4.47,
+    "vetor": "<0, 4, 2>"
+  },
+  {
+    "arquivo": "app/controllers/recargas_controller.rb",
+    "metodo": "exigir_estudante_pagante",
+    "linha": 108,
+    "abc": 4.12,
+    "vetor": "<0, 4, 1>"
+  },
+  {
+    "arquivo": "app/controllers/recargas_controller.rb",
+    "metodo": "buscar_recarga",
+    "linha": 119,
+    "abc": 5.1,
+    "vetor": "<1, 5, 0>"
+  },
+  {
+    "arquivo": "app/controllers/extratos_controller.rb",
+    "metodo": "show",
+    "linha": 8,
+    "abc": 11.58,
+    "vetor": "<3, 11, 2>"
+  },
+  {
+    "arquivo": "app/controllers/extratos_controller.rb",
+    "metodo": "outra_matricula?",
+    "linha": 27,
+    "abc": 7.28,
+    "vetor": "<0, 7, 2>"
+  },
+  {
+    "arquivo": "app/controllers/extratos_controller.rb",
+    "metodo": "recusar_outra_matricula",
+    "linha": 36,
+    "abc": 1.0,
+    "vetor": "<0, 1, 0>"
+  },
+  {
+    "arquivo": "app/controllers/extratos_controller.rb",
+    "metodo": "enviar_pdf",
+    "linha": 45,
+    "abc": 4.12,
+    "vetor": "<1, 4, 0>"
+  },
+  {
+    "arquivo": "app/models/dados_do_cartao.rb",
+    "metodo": "validar_numero",
+    "linha": 22,
+    "abc": 7.35,
+    "vetor": "<1, 7, 2>"
+  },
+  {
+    "arquivo": "app/models/dados_do_cartao.rb",
+    "metodo": "formato_numero_valido?",
+    "linha": 33,
+    "abc": 4.47,
+    "vetor": "<0, 4, 2>"
+  },
+  {
+    "arquivo": "app/models/dados_do_cartao.rb",
+    "metodo": "luhn_valido?",
+    "linha": 42,
+    "abc": 11.87,
+    "vetor": "<4, 10, 5>"
+  },
+  {
+    "arquivo": "app/models/dados_do_cartao.rb",
+    "metodo": "validar_cpf",
+    "linha": 55,
+    "abc": 4.47,
+    "vetor": "<0, 4, 2>"
+  },
+  {
+    "arquivo": "app/models/dados_do_cartao.rb",
+    "metodo": "formato_cpf_valido?",
+    "linha": 65,
+    "abc": 3.0,
+    "vetor": "<0, 3, 0>"
+  },
+  {
+    "arquivo": "app/models/dados_do_cartao.rb",
+    "metodo": "digitos_cpf_validos?",
+    "linha": 73,
+    "abc": 11.36,
+    "vetor": "<2, 10, 5>"
+  },
+  {
+    "arquivo": "app/models/dados_do_cartao.rb",
+    "metodo": "calcular_verificador_cpf",
+    "linha": 86,
+    "abc": 9.43,
+    "vetor": "<4, 8, 3>"
+  },
+  {
+    "arquivo": "app/models/dados_do_cartao.rb",
+    "metodo": "validar_nome",
+    "linha": 99,
+    "abc": 6.08,
+    "vetor": "<0, 6, 1>"
+  },
+  {
+    "arquivo": "app/models/dados_do_cartao.rb",
+    "metodo": "validar_validade",
+    "linha": 109,
+    "abc": 4.47,
+    "vetor": "<0, 4, 2>"
+  },
+  {
+    "arquivo": "app/models/dados_do_cartao.rb",
+    "metodo": "formato_validade_valido?",
+    "linha": 119,
+    "abc": 3.0,
+    "vetor": "<0, 3, 0>"
+  },
+  {
+    "arquivo": "app/models/dados_do_cartao.rb",
+    "metodo": "validade_no_prazo?",
+    "linha": 127,
+    "abc": 7.87,
+    "vetor": "<3, 7, 2>"
+  },
+  {
+    "arquivo": "app/models/dados_do_cartao.rb",
+    "metodo": "validar_cvv",
+    "linha": 138,
+    "abc": 5.1,
+    "vetor": "<0, 5, 1>"
+  },
+  {
+    "arquivo": "app/models/recarga.rb",
+    "metodo": "pix?",
+    "linha": 33,
+    "abc": 1.41,
+    "vetor": "<0, 1, 1>"
+  },
+  {
+    "arquivo": "app/models/recarga.rb",
+    "metodo": "confirmada?",
+    "linha": 41,
+    "abc": 1.41,
+    "vetor": "<0, 1, 1>"
+  },
+  {
+    "arquivo": "app/models/recarga.rb",
+    "metodo": "expirada?",
+    "linha": 49,
+    "abc": 5.83,
+    "vetor": "<0, 5, 3>"
+  },
+  {
+    "arquivo": "app/models/recarga.rb",
+    "metodo": "agendar_cancelamento_pix",
+    "linha": 59,
+    "abc": 5.83,
+    "vetor": "<0, 5, 3>"
+  },
+  {
+    "arquivo": "app/models/consumo.rb",
+    "metodo": "corresponde_a?",
+    "linha": 25,
+    "abc": 6.4,
+    "vetor": "<0, 4, 5>"
+  },
+  {
+    "arquivo": "app/services/solicitar_recarga.rb",
+    "metodo": "executar",
+    "linha": 11,
+    "abc": 2.0,
+    "vetor": "<0, 2, 0>"
+  },
+  {
+    "arquivo": "app/services/solicitar_recarga.rb",
+    "metodo": "initialize",
+    "linha": 24,
+    "abc": 4.0,
+    "vetor": "<4, 0, 0>"
+  },
+  {
+    "arquivo": "app/services/solicitar_recarga.rb",
+    "metodo": "executar",
+    "linha": 35,
+    "abc": 13.49,
+    "vetor": "<2, 13, 3>"
+  },
+  {
+    "arquivo": "app/services/solicitar_recarga.rb",
+    "metodo": "validar_ambiente!",
+    "linha": 57,
+    "abc": 5.39,
+    "vetor": "<0, 5, 2>"
+  },
+  {
+    "arquivo": "app/services/solicitar_recarga.rb",
+    "metodo": "validar_forma_pagamento!",
+    "linha": 67,
+    "abc": 2.24,
+    "vetor": "<0, 2, 1>"
+  },
+  {
+    "arquivo": "app/services/solicitar_recarga.rb",
+    "metodo": "validar_cartao!",
+    "linha": 77,
+    "abc": 6.16,
+    "vetor": "<1, 6, 1>"
+  },
+  {
+    "arquivo": "app/services/solicitar_recarga.rb",
+    "metodo": "validar_estudante!",
+    "linha": 88,
+    "abc": 4.47,
+    "vetor": "<0, 4, 2>"
+  },
+  {
+    "arquivo": "app/services/solicitar_recarga.rb",
+    "metodo": "cancelar_pix_vencidos!",
+    "linha": 102,
+    "abc": 6.0,
+    "vetor": "<0, 6, 0>"
+  },
+  {
+    "arquivo": "app/services/solicitar_recarga.rb",
+    "metodo": "validar_limite!",
+    "linha": 113,
+    "abc": 7.35,
+    "vetor": "<1, 7, 2>"
+  },
+  {
+    "arquivo": "app/services/solicitar_recarga.rb",
+    "metodo": "atributos_da_recarga",
+    "linha": 127,
+    "abc": 4.69,
+    "vetor": "<2, 3, 3>"
+  },
+  {
+    "arquivo": "app/services/solicitar_recarga.rb",
+    "metodo": "atributos_pix",
+    "linha": 147,
+    "abc": 3.0,
+    "vetor": "<0, 3, 0>"
+  },
+  {
+    "arquivo": "app/services/solicitar_recarga.rb",
+    "metodo": "atributos_cartao",
+    "linha": 158,
+    "abc": 4.12,
+    "vetor": "<1, 4, 0>"
+  },
+  {
+    "arquivo": "app/services/confirmar_recarga_pix.rb",
+    "metodo": "executar",
+    "linha": 10,
+    "abc": 2.0,
+    "vetor": "<0, 2, 0>"
+  },
+  {
+    "arquivo": "app/services/confirmar_recarga_pix.rb",
+    "metodo": "initialize",
+    "linha": 18,
+    "abc": 2.24,
+    "vetor": "<2, 1, 0>"
+  },
+  {
+    "arquivo": "app/services/confirmar_recarga_pix.rb",
+    "metodo": "executar",
+    "linha": 28,
+    "abc": 4.58,
+    "vetor": "<1, 4, 2>"
+  },
+  {
+    "arquivo": "app/services/confirmar_recarga_pix.rb",
+    "metodo": "validar_ambiente!",
+    "linha": 48,
+    "abc": 5.39,
+    "vetor": "<0, 5, 2>"
+  },
+  {
+    "arquivo": "app/services/confirmar_recarga_pix.rb",
+    "metodo": "processar_recarga",
+    "linha": 59,
+    "abc": 8.25,
+    "vetor": "<0, 8, 2>"
+  },
+  {
+    "arquivo": "app/services/confirmar_recarga_pix.rb",
+    "metodo": "validar_pix!",
+    "linha": 75,
+    "abc": 2.24,
+    "vetor": "<0, 2, 1>"
+  },
+  {
+    "arquivo": "app/services/confirmar_recarga_pix.rb",
+    "metodo": "cancelada_ou_expirada?",
+    "linha": 85,
+    "abc": 2.83,
+    "vetor": "<0, 2, 2>"
+  },
+  {
+    "arquivo": "app/services/confirmar_recarga_pix.rb",
+    "metodo": "cancelar_recarga!",
+    "linha": 93,
+    "abc": 1.0,
+    "vetor": "<0, 1, 0>"
+  },
+  {
+    "arquivo": "app/services/confirmar_recarga_pix.rb",
+    "metodo": "validar_usuario!",
+    "linha": 102,
+    "abc": 4.47,
+    "vetor": "<0, 4, 2>"
+  },
+  {
+    "arquivo": "app/services/confirmar_recarga_pix.rb",
+    "metodo": "validar_limite!",
+    "linha": 112,
+    "abc": 4.47,
+    "vetor": "<0, 4, 2>"
+  },
+  {
+    "arquivo": "app/services/confirmar_recarga_pix.rb",
+    "metodo": "confirmar_recarga!",
+    "linha": 122,
+    "abc": 6.0,
+    "vetor": "<0, 6, 0>"
+  },
+  {
+    "arquivo": "app/services/registrar_consumo.rb",
+    "metodo": "executar",
+    "linha": 21,
+    "abc": 2.0,
+    "vetor": "<0, 2, 0>"
+  },
+  {
+    "arquivo": "app/services/registrar_consumo.rb",
+    "metodo": "initialize",
+    "linha": 36,
+    "abc": 5.0,
+    "vetor": "<5, 0, 0>"
+  },
+  {
+    "arquivo": "app/services/registrar_consumo.rb",
+    "metodo": "executar",
+    "linha": 50,
+    "abc": 7.14,
+    "vetor": "<1, 7, 1>"
+  },
+  {
+    "arquivo": "app/services/registrar_consumo.rb",
+    "metodo": "converter_valor",
+    "linha": 70,
+    "abc": 5.2,
+    "vetor": "<1, 5, 1>"
+  },
+  {
+    "arquivo": "app/services/registrar_consumo.rb",
+    "metodo": "validar_referencia!",
+    "linha": 82,
+    "abc": 5.1,
+    "vetor": "<0, 5, 1>"
+  },
+  {
+    "arquivo": "app/services/registrar_consumo.rb",
+    "metodo": "validar_usuario!",
+    "linha": 91,
+    "abc": 8.54,
+    "vetor": "<0, 8, 3>"
+  },
+  {
+    "arquivo": "app/services/registrar_consumo.rb",
+    "metodo": "consumo_repetido",
+    "linha": 103,
+    "abc": 6.4,
+    "vetor": "<1, 6, 2>"
+  },
+  {
+    "arquivo": "app/services/registrar_consumo.rb",
+    "metodo": "debitar",
+    "linha": 119,
+    "abc": 11.09,
+    "vetor": "<1, 11, 1>"
+  },
+  {
+    "arquivo": "app/services/cancelar_pix_expirados.rb",
+    "metodo": "executar",
+    "linha": 7,
+    "abc": 5.0,
+    "vetor": "<0, 5, 0>"
+  },
+  {
+    "arquivo": "app/services/valor_da_recarga.rb",
+    "metodo": "converter",
+    "linha": 10,
+    "abc": 15.94,
+    "vetor": "<2, 15, 5>"
+  },
+  {
+    "arquivo": "app/services/extrato_do_estudante.rb",
+    "metodo": "initialize",
+    "linha": 11,
+    "abc": 7.62,
+    "vetor": "<3, 7, 0>"
+  },
+  {
+    "arquivo": "app/services/extrato_do_estudante.rb",
+    "metodo": "vazio?",
+    "linha": 28,
+    "abc": 4.12,
+    "vetor": "<0, 4, 1>"
+  },
+  {
+    "arquivo": "app/services/gerar_pdf_do_extrato.rb",
+    "metodo": "executar",
+    "linha": 11,
+    "abc": 2.0,
+    "vetor": "<0, 2, 0>"
+  },
+  {
+    "arquivo": "app/services/gerar_pdf_do_extrato.rb",
+    "metodo": "formatar_valor",
+    "linha": 19,
+    "abc": 1.0,
+    "vetor": "<0, 1, 0>"
+  },
+  {
+    "arquivo": "app/services/gerar_pdf_do_extrato.rb",
+    "metodo": "initialize",
+    "linha": 32,
+    "abc": 1.0,
+    "vetor": "<1, 0, 0>"
+  },
+  {
+    "arquivo": "app/services/gerar_pdf_do_extrato.rb",
+    "metodo": "executar",
+    "linha": 40,
+    "abc": 9.06,
+    "vetor": "<0, 9, 1>"
+  },
+  {
+    "arquivo": "app/services/gerar_pdf_do_extrato.rb",
+    "metodo": "criar_documento",
+    "linha": 61,
+    "abc": 2.24,
+    "vetor": "<1, 2, 0>"
+  },
+  {
+    "arquivo": "app/services/gerar_pdf_do_extrato.rb",
+    "metodo": "escrever_cabecalho",
+    "linha": 74,
+    "abc": 4.0,
+    "vetor": "<0, 4, 0>"
+  },
+  {
+    "arquivo": "app/services/gerar_pdf_do_extrato.rb",
+    "metodo": "escrever_identificacao",
+    "linha": 85,
+    "abc": 10.0,
+    "vetor": "<0, 10, 0>"
+  },
+  {
+    "arquivo": "app/services/gerar_pdf_do_extrato.rb",
+    "metodo": "escrever_recargas",
+    "linha": 96,
+    "abc": 3.16,
+    "vetor": "<1, 3, 0>"
+  },
+  {
+    "arquivo": "app/services/gerar_pdf_do_extrato.rb",
+    "metodo": "escrever_refeicoes",
+    "linha": 110,
+    "abc": 3.16,
+    "vetor": "<1, 3, 0>"
+  },
+  {
+    "arquivo": "app/services/gerar_pdf_do_extrato.rb",
+    "metodo": "escrever_secao",
+    "linha": 124,
+    "abc": 9.54,
+    "vetor": "<1, 9, 3>"
+  },
+  {
+    "arquivo": "app/services/gerar_pdf_do_extrato.rb",
+    "metodo": "linha_recarga",
+    "linha": 143,
+    "abc": 5.39,
+    "vetor": "<2, 5, 0>"
+  },
+  {
+    "arquivo": "app/services/gerar_pdf_do_extrato.rb",
+    "metodo": "linha_consumo",
+    "linha": 154,
+    "abc": 6.32,
+    "vetor": "<2, 6, 0>"
+  },
+  {
+    "arquivo": "app/services/gerar_pdf_do_extrato.rb",
+    "metodo": "numerar_paginas",
+    "linha": 165,
+    "abc": 1.0,
+    "vetor": "<0, 1, 0>"
+  },
+  {
+    "arquivo": "app/jobs/cancelar_pix_expirados_job.rb",
+    "metodo": "perform",
+    "linha": 9,
+    "abc": 1.0,
+    "vetor": "<0, 1, 0>"
+  }
+]

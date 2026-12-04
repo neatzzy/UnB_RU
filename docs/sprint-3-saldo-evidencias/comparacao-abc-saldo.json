@@ -1,0 +1,698 @@
+{
+  "revisao_anterior": "a0e68fa",
+  "arquivos": [
+    {
+      "arquivo": "app/controllers/area_estudante_controller.rb",
+      "antes": [
+        {
+          "metodo": "index",
+          "linha": 8,
+          "abc": 0.0
+        },
+        {
+          "metodo": "exigir_estudante",
+          "linha": 16,
+          "abc": 4.47
+        }
+      ],
+      "depois": [
+        {
+          "metodo": "index",
+          "linha": 8,
+          "abc": 0.0
+        },
+        {
+          "metodo": "exigir_estudante",
+          "linha": 16,
+          "abc": 4.47
+        }
+      ]
+    },
+    {
+      "arquivo": "app/controllers/recargas_controller.rb",
+      "antes": [
+        {
+          "metodo": "new",
+          "linha": 6,
+          "abc": 1.0
+        },
+        {
+          "metodo": "create",
+          "linha": 10,
+          "abc": 22.05
+        },
+        {
+          "metodo": "show",
+          "linha": 39,
+          "abc": 2.0
+        },
+        {
+          "metodo": "confirmar_pix",
+          "linha": 44,
+          "abc": 6.16
+        },
+        {
+          "metodo": "exigir_estudante",
+          "linha": 55,
+          "abc": 4.47
+        },
+        {
+          "metodo": "exigir_estudante_pagante",
+          "linha": 62,
+          "abc": 4.12
+        },
+        {
+          "metodo": "buscar_recarga",
+          "linha": 69,
+          "abc": 5.1
+        }
+      ],
+      "depois": [
+        {
+          "metodo": "new",
+          "linha": 12,
+          "abc": 1.0
+        },
+        {
+          "metodo": "create",
+          "linha": 20,
+          "abc": 14.59
+        },
+        {
+          "metodo": "show",
+          "linha": 40,
+          "abc": 2.0
+        },
+        {
+          "metodo": "confirmar_pix",
+          "linha": 49,
+          "abc": 6.16
+        },
+        {
+          "metodo": "parametros_recarga",
+          "linha": 64,
+          "abc": 4.0
+        },
+        {
+          "metodo": "parametros_cartao",
+          "linha": 74,
+          "abc": 5.0
+        },
+        {
+          "metodo": "mensagem_da_recarga",
+          "linha": 85,
+          "abc": 2.24
+        },
+        {
+          "metodo": "exigir_estudante",
+          "linha": 97,
+          "abc": 4.47
+        },
+        {
+          "metodo": "exigir_estudante_pagante",
+          "linha": 108,
+          "abc": 4.12
+        },
+        {
+          "metodo": "buscar_recarga",
+          "linha": 119,
+          "abc": 5.1
+        }
+      ]
+    },
+    {
+      "arquivo": "app/controllers/extratos_controller.rb",
+      "antes": [
+        {
+          "metodo": "show",
+          "linha": 2,
+          "abc": 20.78
+        }
+      ],
+      "depois": [
+        {
+          "metodo": "show",
+          "linha": 8,
+          "abc": 11.58
+        },
+        {
+          "metodo": "outra_matricula?",
+          "linha": 27,
+          "abc": 7.28
+        },
+        {
+          "metodo": "recusar_outra_matricula",
+          "linha": 36,
+          "abc": 1.0
+        },
+        {
+          "metodo": "enviar_pdf",
+          "linha": 45,
+          "abc": 4.12
+        }
+      ]
+    },
+    {
+      "arquivo": "app/models/dados_do_cartao.rb",
+      "antes": [
+        {
+          "metodo": "validar_numero",
+          "linha": 14,
+          "abc": 24.78
+        },
+        {
+          "metodo": "validar_cpf",
+          "linha": 35,
+          "abc": 29.27
+        },
+        {
+          "metodo": "validar_nome",
+          "linha": 68,
+          "abc": 6.08
+        },
+        {
+          "metodo": "validar_validade",
+          "linha": 74,
+          "abc": 14.87
+        },
+        {
+          "metodo": "validar_cvv",
+          "linha": 88,
+          "abc": 5.1
+        }
+      ],
+      "depois": [
+        {
+          "metodo": "validar_numero",
+          "linha": 22,
+          "abc": 7.35
+        },
+        {
+          "metodo": "formato_numero_valido?",
+          "linha": 33,
+          "abc": 4.47
+        },
+        {
+          "metodo": "luhn_valido?",
+          "linha": 42,
+          "abc": 11.87
+        },
+        {
+          "metodo": "validar_cpf",
+          "linha": 55,
+          "abc": 4.47
+        },
+        {
+          "metodo": "formato_cpf_valido?",
+          "linha": 65,
+          "abc": 3.0
+        },
+        {
+          "metodo": "digitos_cpf_validos?",
+          "linha": 73,
+          "abc": 11.36
+        },
+        {
+          "metodo": "calcular_verificador_cpf",
+          "linha": 86,
+          "abc": 9.43
+        },
+        {
+          "metodo": "validar_nome",
+          "linha": 99,
+          "abc": 6.08
+        },
+        {
+          "metodo": "validar_validade",
+          "linha": 109,
+          "abc": 4.47
+        },
+        {
+          "metodo": "formato_validade_valido?",
+          "linha": 119,
+          "abc": 3.0
+        },
+        {
+          "metodo": "validade_no_prazo?",
+          "linha": 127,
+          "abc": 7.87
+        },
+        {
+          "metodo": "validar_cvv",
+          "linha": 138,
+          "abc": 5.1
+        }
+      ]
+    },
+    {
+      "arquivo": "app/models/recarga.rb",
+      "antes": [
+        {
+          "metodo": "pix?",
+          "linha": 27,
+          "abc": 1.41
+        },
+        {
+          "metodo": "confirmada?",
+          "linha": 31,
+          "abc": 1.41
+        },
+        {
+          "metodo": "expirada?",
+          "linha": 35,
+          "abc": 5.83
+        },
+        {
+          "metodo": "agendar_cancelamento_pix",
+          "linha": 41,
+          "abc": 5.83
+        }
+      ],
+      "depois": [
+        {
+          "metodo": "pix?",
+          "linha": 33,
+          "abc": 1.41
+        },
+        {
+          "metodo": "confirmada?",
+          "linha": 41,
+          "abc": 1.41
+        },
+        {
+          "metodo": "expirada?",
+          "linha": 49,
+          "abc": 5.83
+        },
+        {
+          "metodo": "agendar_cancelamento_pix",
+          "linha": 59,
+          "abc": 5.83
+        }
+      ]
+    },
+    {
+      "arquivo": "app/models/consumo.rb",
+      "antes": [
+        {
+          "metodo": "corresponde_a?",
+          "linha": 25,
+          "abc": 6.4
+        }
+      ],
+      "depois": [
+        {
+          "metodo": "corresponde_a?",
+          "linha": 25,
+          "abc": 6.4
+        }
+      ]
+    },
+    {
+      "arquivo": "app/services/solicitar_recarga.rb",
+      "antes": [
+        {
+          "metodo": "executar",
+          "linha": 4,
+          "abc": 49.86
+        }
+      ],
+      "depois": [
+        {
+          "metodo": "executar",
+          "linha": 11,
+          "abc": 2.0
+        },
+        {
+          "metodo": "initialize",
+          "linha": 24,
+          "abc": 4.0
+        },
+        {
+          "metodo": "executar",
+          "linha": 35,
+          "abc": 13.49
+        },
+        {
+          "metodo": "validar_ambiente!",
+          "linha": 57,
+          "abc": 5.39
+        },
+        {
+          "metodo": "validar_forma_pagamento!",
+          "linha": 67,
+          "abc": 2.24
+        },
+        {
+          "metodo": "validar_cartao!",
+          "linha": 77,
+          "abc": 6.16
+        },
+        {
+          "metodo": "validar_estudante!",
+          "linha": 88,
+          "abc": 4.47
+        },
+        {
+          "metodo": "cancelar_pix_vencidos!",
+          "linha": 102,
+          "abc": 6.0
+        },
+        {
+          "metodo": "validar_limite!",
+          "linha": 113,
+          "abc": 7.35
+        },
+        {
+          "metodo": "atributos_da_recarga",
+          "linha": 127,
+          "abc": 4.69
+        },
+        {
+          "metodo": "atributos_pix",
+          "linha": 147,
+          "abc": 3.0
+        },
+        {
+          "metodo": "atributos_cartao",
+          "linha": 158,
+          "abc": 4.12
+        }
+      ]
+    },
+    {
+      "arquivo": "app/services/confirmar_recarga_pix.rb",
+      "antes": [
+        {
+          "metodo": "executar",
+          "linha": 4,
+          "abc": 31.84
+        }
+      ],
+      "depois": [
+        {
+          "metodo": "executar",
+          "linha": 10,
+          "abc": 2.0
+        },
+        {
+          "metodo": "initialize",
+          "linha": 18,
+          "abc": 2.24
+        },
+        {
+          "metodo": "executar",
+          "linha": 28,
+          "abc": 4.58
+        },
+        {
+          "metodo": "validar_ambiente!",
+          "linha": 48,
+          "abc": 5.39
+        },
+        {
+          "metodo": "processar_recarga",
+          "linha": 59,
+          "abc": 8.25
+        },
+        {
+          "metodo": "validar_pix!",
+          "linha": 75,
+          "abc": 2.24
+        },
+        {
+          "metodo": "cancelada_ou_expirada?",
+          "linha": 85,
+          "abc": 2.83
+        },
+        {
+          "metodo": "cancelar_recarga!",
+          "linha": 93,
+          "abc": 1.0
+        },
+        {
+          "metodo": "validar_usuario!",
+          "linha": 102,
+          "abc": 4.47
+        },
+        {
+          "metodo": "validar_limite!",
+          "linha": 112,
+          "abc": 4.47
+        },
+        {
+          "metodo": "confirmar_recarga!",
+          "linha": 122,
+          "abc": 6.0
+        }
+      ]
+    },
+    {
+      "arquivo": "app/services/registrar_consumo.rb",
+      "antes": [
+        {
+          "metodo": "executar",
+          "linha": 21,
+          "abc": 2.0
+        },
+        {
+          "metodo": "initialize",
+          "linha": 36,
+          "abc": 5.0
+        },
+        {
+          "metodo": "executar",
+          "linha": 50,
+          "abc": 7.14
+        },
+        {
+          "metodo": "converter_valor",
+          "linha": 70,
+          "abc": 5.2
+        },
+        {
+          "metodo": "validar_referencia!",
+          "linha": 82,
+          "abc": 5.1
+        },
+        {
+          "metodo": "validar_usuario!",
+          "linha": 91,
+          "abc": 8.54
+        },
+        {
+          "metodo": "consumo_repetido",
+          "linha": 103,
+          "abc": 6.4
+        },
+        {
+          "metodo": "debitar",
+          "linha": 119,
+          "abc": 11.09
+        }
+      ],
+      "depois": [
+        {
+          "metodo": "executar",
+          "linha": 21,
+          "abc": 2.0
+        },
+        {
+          "metodo": "initialize",
+          "linha": 36,
+          "abc": 5.0
+        },
+        {
+          "metodo": "executar",
+          "linha": 50,
+          "abc": 7.14
+        },
+        {
+          "metodo": "converter_valor",
+          "linha": 70,
+          "abc": 5.2
+        },
+        {
+          "metodo": "validar_referencia!",
+          "linha": 82,
+          "abc": 5.1
+        },
+        {
+          "metodo": "validar_usuario!",
+          "linha": 91,
+          "abc": 8.54
+        },
+        {
+          "metodo": "consumo_repetido",
+          "linha": 103,
+          "abc": 6.4
+        },
+        {
+          "metodo": "debitar",
+          "linha": 119,
+          "abc": 11.09
+        }
+      ]
+    },
+    {
+      "arquivo": "app/services/cancelar_pix_expirados.rb",
+      "antes": [
+        {
+          "metodo": "executar",
+          "linha": 2,
+          "abc": 5.0
+        }
+      ],
+      "depois": [
+        {
+          "metodo": "executar",
+          "linha": 7,
+          "abc": 5.0
+        }
+      ]
+    },
+    {
+      "arquivo": "app/services/valor_da_recarga.rb",
+      "antes": [
+        {
+          "metodo": "converter",
+          "linha": 4,
+          "abc": 15.94
+        }
+      ],
+      "depois": [
+        {
+          "metodo": "converter",
+          "linha": 10,
+          "abc": 15.94
+        }
+      ]
+    },
+    {
+      "arquivo": "app/services/extrato_do_estudante.rb",
+      "antes": [
+        {
+          "metodo": "initialize",
+          "linha": 4,
+          "abc": 7.62
+        },
+        {
+          "metodo": "vazio?",
+          "linha": 17,
+          "abc": 4.12
+        }
+      ],
+      "depois": [
+        {
+          "metodo": "initialize",
+          "linha": 11,
+          "abc": 7.62
+        },
+        {
+          "metodo": "vazio?",
+          "linha": 28,
+          "abc": 4.12
+        }
+      ]
+    },
+    {
+      "arquivo": "app/services/gerar_pdf_do_extrato.rb",
+      "antes": [
+        {
+          "metodo": "executar",
+          "linha": 4,
+          "abc": 49.99
+        },
+        {
+          "metodo": "formatar_valor",
+          "linha": 69,
+          "abc": 1.0
+        }
+      ],
+      "depois": [
+        {
+          "metodo": "executar",
+          "linha": 11,
+          "abc": 2.0
+        },
+        {
+          "metodo": "formatar_valor",
+          "linha": 19,
+          "abc": 1.0
+        },
+        {
+          "metodo": "initialize",
+          "linha": 32,
+          "abc": 1.0
+        },
+        {
+          "metodo": "executar",
+          "linha": 40,
+          "abc": 9.06
+        },
+        {
+          "metodo": "criar_documento",
+          "linha": 61,
+          "abc": 2.24
+        },
+        {
+          "metodo": "escrever_cabecalho",
+          "linha": 74,
+          "abc": 4.0
+        },
+        {
+          "metodo": "escrever_identificacao",
+          "linha": 85,
+          "abc": 10.0
+        },
+        {
+          "metodo": "escrever_recargas",
+          "linha": 96,
+          "abc": 3.16
+        },
+        {
+          "metodo": "escrever_refeicoes",
+          "linha": 110,
+          "abc": 3.16
+        },
+        {
+          "metodo": "escrever_secao",
+          "linha": 124,
+          "abc": 9.54
+        },
+        {
+          "metodo": "linha_recarga",
+          "linha": 143,
+          "abc": 5.39
+        },
+        {
+          "metodo": "linha_consumo",
+          "linha": 154,
+          "abc": 6.32
+        },
+        {
+          "metodo": "numerar_paginas",
+          "linha": 165,
+          "abc": 1.0
+        }
+      ]
+    },
+    {
+      "arquivo": "app/jobs/cancelar_pix_expirados_job.rb",
+      "antes": [
+        {
+          "metodo": "perform",
+          "linha": 4,
+          "abc": 1.0
+        }
+      ],
+      "depois": [
+        {
+          "metodo": "perform",
+          "linha": 9,
+          "abc": 1.0
+        }
+      ]
+    }
+  ]
+}

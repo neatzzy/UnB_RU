@@ -1,0 +1,19 @@
+{
+  "sexta-feira": {
+    "cafe_da_manha": {
+      "complemento_padrao": "Pão com queijo",
+      "complemento_ovolactovegetariano": "Cuscuz com ovo",
+      "complemento_vegetariano_estrito": "Cuscuz com legumes"
+    },
+    "almoco": {
+      "prato_principal_padrao": "Frango ao molho",
+      "prato_principal_ovolactovegetariano": "Omelete de forno",
+      "prato_principal_vegetariano_estrito": "Grão-de-bico"
+    },
+    "jantar": {
+      "prato_principal_padrao": "Peixe assado",
+      "prato_principal_ovolactovegetariano": "Panqueca de ricota",
+      "prato_principal_vegetariano_estrito": "Ensopado de lentilha"
+    }
+  }
+}
