@@ -1,0 +1,2 @@
+class SorteioController < ApplicationController
+end
