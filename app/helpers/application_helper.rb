@@ -1,3 +1,4 @@
+# Helpers usados em todas as telas.
 module ApplicationHelper
   # Ícones em SVG inline (traços do conjunto Lucide, licença MIT).
   ICONES = {
@@ -31,9 +32,12 @@ module ApplicationHelper
     chevron_right: '<path d="m9 18 6-6-6-6"/>'
   }.freeze
 
-  # Renderiza um ícone SVG decorativo que herda a cor do texto (currentColor).
-  #   = icon :lock
-  #   = icon :eye, class: "icone--grande", data: { ... }
+  # Ícone SVG decorativo que herda a cor do texto (+currentColor+).
+  #
+  # Argumentos:: +nome+, uma chave de ICONES (como +:lock+); +opcoes+, atributos extras do +svg+,
+  #              como +class:+ e +data:+.
+  # Retorno:: HTML do +svg+. Nome desconhecido levanta KeyError.
+  # Efeitos colaterais:: nenhum.
   def icon(nome, **opcoes)
     tracos = ICONES.fetch(nome.to_sym)
     classes = [ "icone", opcoes.delete(:class) ].compact.join(" ")

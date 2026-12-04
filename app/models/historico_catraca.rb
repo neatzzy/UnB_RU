@@ -1,3 +1,5 @@
+# Uma leitura de catraca com aluno identificado, liberada ou bloqueada. É o que o histórico local
+# (#7) e o relatório global (#9) mostram.
 class HistoricoCatraca < ApplicationRecord
   self.table_name = "historicos_catraca"
 

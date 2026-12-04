@@ -86,6 +86,16 @@ Os cenários em `features/` são executados por padrão com o driver `rack_test`
 que não executa JavaScript. Por isso toda tela deve funcionar com formulários e
 links comuns, e o Hotwire entra como melhoria progressiva.
 
+### Documentação do código
+
+Cada classe e método de `app/` tem um comentário RDoc com descrição, argumentos,
+retorno e efeitos colaterais (redirects e mudanças no banco).
+
+```bash
+bin/rails rdoc           # gera o HTML em doc/app (abrir doc/app/index.html)
+bin/rails rdoc:coverage  # lista o que ainda está sem documentação
+```
+
 ## Estrutura do projeto
 
 | Caminho | Conteúdo |

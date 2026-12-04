@@ -39,3 +39,6 @@
 
 # Relatório do SimpleCov, gerado a cada execução do RSpec.
 /coverage/
+
+# Documentação gerada pelo RDoc (bin/rails rdoc).
+/doc/app
